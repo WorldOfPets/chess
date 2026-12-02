@@ -1,0 +1,74 @@
+{
+    "id": "/",
+    "name": "Гамбит — шахматный клуб",
+    "short_name": "Гамбит",
+    "description": "Шахматы онлайн: пять уровней ботов, партия с другом по коду и турниры до 120 участников.",
+    "lang": "ru",
+    "dir": "ltr",
+    "start_url": "/?source=pwa",
+    "scope": "/",
+    "display": "standalone",
+    "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+    "orientation": "any",
+    "background_color": "#0d1410",
+    "theme_color": "#0d1410",
+    "categories": ["games", "education", "sports"],
+    "icons": [
+        {
+            "src": "/icons/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icons/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icons/icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ],
+    "shortcuts": [
+        {
+            "name": "Играть с ботом",
+            "short_name": "С ботом",
+            "url": "/games/bot",
+            "icons": [
+                {
+                    "src": "/icons/icon-192.png",
+                    "sizes": "192x192",
+                    "type": "image/png"
+                }
+            ]
+        },
+        {
+            "name": "Турниры",
+            "short_name": "Турниры",
+            "url": "/tournaments",
+            "icons": [
+                {
+                    "src": "/icons/icon-192.png",
+                    "sizes": "192x192",
+                    "type": "image/png"
+                }
+            ]
+        },
+        {
+            "name": "Партия по коду",
+            "short_name": "По коду",
+            "url": "/join",
+            "icons": [
+                {
+                    "src": "/icons/icon-192.png",
+                    "sizes": "192x192",
+                    "type": "image/png"
+                }
+            ]
+        }
+    ]
+}

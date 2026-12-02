@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /admin
+Disallow: /g/
+Disallow: /join
+Disallow: /profile
+Disallow: /tournaments
+Allow: /

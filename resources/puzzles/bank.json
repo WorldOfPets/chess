@@ -1,0 +1,3375 @@
+[
+    {
+        "id": "0HCFf",
+        "fen": "r3kb1r/pP2pppp/2Q3q1/8/2P3b1/2n1B3/PP3PPP/R3KBNR b KQkq - 0 11",
+        "side": "b",
+        "rating": 829,
+        "themes": [
+            "advantage",
+            "opening",
+            "short"
+        ],
+        "category": "opening",
+        "category_label": "Дебют",
+        "title": "Перевес в дебюте",
+        "difficulty": "Новичок",
+        "hint": "Развивайте фигуры и боритесь за центр.",
+        "solution": [
+            "g6c6",
+            "b7a8q",
+            "c6a8"
+        ],
+        "line_san": [
+            "Qxc6",
+            "bxa8=Q+",
+            "Qxa8"
+        ],
+        "first_move": "g6c6",
+        "first_san": "Qxc6",
+        "source": "https://lichess.org/training/0HCFf",
+        "game_url": "https://lichess.org/game/FH6HsffR#21",
+        "number": 1
+    },
+    {
+        "id": "0Cxzd",
+        "fen": "r3kb1r/ppp2ppp/2n1p3/3P4/3PnPP1/4PNqP/PP2K1B1/1RBQ2R1 b kq - 0 13",
+        "side": "b",
+        "rating": 1108,
+        "themes": [
+            "crushing",
+            "opening",
+            "short"
+        ],
+        "category": "opening",
+        "category_label": "Дебют",
+        "title": "Решающий удар",
+        "difficulty": "Лёгкая",
+        "hint": "Развивайте фигуры и боритесь за центр.",
+        "solution": [
+            "g3f2",
+            "e2d3",
+            "c6b4"
+        ],
+        "line_san": [
+            "Qf2+",
+            "Kd3",
+            "Nb4+"
+        ],
+        "first_move": "g3f2",
+        "first_san": "Qf2+",
+        "source": "https://lichess.org/training/0Cxzd",
+        "game_url": "https://lichess.org/game/4vMzUDEJ#25",
+        "number": 2
+    },
+    {
+        "id": "04Vtq",
+        "fen": "r2qk2r/pp2b1pp/2pp4/5b2/5Pn1/1BN4P/PPP3P1/R1BQR1K1 b kq - 0 14",
+        "side": "b",
+        "rating": 1217,
+        "themes": [
+            "advantage",
+            "opening",
+            "short"
+        ],
+        "category": "opening",
+        "category_label": "Дебют",
+        "title": "Перевес в дебюте",
+        "difficulty": "Лёгкая",
+        "hint": "Развивайте фигуры и боритесь за центр.",
+        "solution": [
+            "d8b6",
+            "c1e3",
+            "g4e3"
+        ],
+        "line_san": [
+            "Qb6+",
+            "Be3",
+            "Nxe3"
+        ],
+        "first_move": "d8b6",
+        "first_san": "Qb6+",
+        "source": "https://lichess.org/training/04Vtq",
+        "game_url": "https://lichess.org/game/GUJEJoUF#27",
+        "number": 3
+    },
+    {
+        "id": "05ojR",
+        "fen": "rn3rk1/1bppqpp1/p3p3/1p1nP1N1/3P3P/8/PPP1QPP1/RN2K2R w KQ - 2 12",
+        "side": "w",
+        "rating": 1289,
+        "themes": [
+            "crushing",
+            "opening",
+            "short"
+        ],
+        "category": "opening",
+        "category_label": "Дебют",
+        "title": "Решающий удар",
+        "difficulty": "Лёгкая",
+        "hint": "Развивайте фигуры и боритесь за центр.",
+        "solution": [
+            "e2h5",
+            "d5f6",
+            "e5f6"
+        ],
+        "line_san": [
+            "Qh5",
+            "Nf6",
+            "exf6"
+        ],
+        "first_move": "e2h5",
+        "first_san": "Qh5",
+        "source": "https://lichess.org/training/05ojR",
+        "game_url": "https://lichess.org/game/mrdZVTnw/black#22",
+        "number": 4
+    },
+    {
+        "id": "0L84N",
+        "fen": "2rn1rk1/3qbpp1/p4n1p/7b/P1NpP2B/1B3N1P/1P3PP1/R1Q1R1K1 b - - 0 20",
+        "side": "b",
+        "rating": 1337,
+        "themes": [
+            "advantage",
+            "opening",
+            "short"
+        ],
+        "category": "opening",
+        "category_label": "Дебют",
+        "title": "Перевес в дебюте",
+        "difficulty": "Средняя",
+        "hint": "Развивайте фигуры и боритесь за центр.",
+        "solution": [
+            "h5f3",
+            "h4f6",
+            "e7f6"
+        ],
+        "line_san": [
+            "Bxf3",
+            "Bxf6",
+            "Bxf6"
+        ],
+        "first_move": "h5f3",
+        "first_san": "Bxf3",
+        "source": "https://lichess.org/training/0L84N",
+        "game_url": "https://lichess.org/game/4Tt4IJNe#39",
+        "number": 5
+    },
+    {
+        "id": "08852",
+        "fen": "2kr1b1r/pbp2pp1/5n1p/3qN3/5B2/2Np4/PPP2PPP/R2QR1K1 b - - 1 14",
+        "side": "b",
+        "rating": 1400,
+        "themes": [
+            "master",
+            "opening"
+        ],
+        "category": "opening",
+        "category_label": "Дебют",
+        "title": "Дебютный удар",
+        "difficulty": "Средняя",
+        "hint": "Развивайте фигуры и боритесь за центр.",
+        "solution": [
+            "d5g2"
+        ],
+        "line_san": [
+            "Qxg2#"
+        ],
+        "first_move": "d5g2",
+        "first_san": "Qxg2#",
+        "source": "https://lichess.org/training/08852",
+        "game_url": "https://lichess.org/game/auGIWLuH#27",
+        "number": 6
+    },
+    {
+        "id": "0BZRP",
+        "fen": "r1bqk2r/ppp2ppp/1bn5/3p4/1P1NP3/2P5/P2NBKPP/R1BQ1R2 b kq - 0 11",
+        "side": "b",
+        "rating": 1474,
+        "themes": [
+            "advantage",
+            "opening",
+            "short"
+        ],
+        "category": "opening",
+        "category_label": "Дебют",
+        "title": "Перевес в дебюте",
+        "difficulty": "Средняя",
+        "hint": "Развивайте фигуры и боритесь за центр.",
+        "solution": [
+            "c6d4",
+            "c3d4",
+            "b6d4"
+        ],
+        "line_san": [
+            "Nxd4",
+            "cxd4",
+            "Bxd4+"
+        ],
+        "first_move": "c6d4",
+        "first_san": "Nxd4",
+        "source": "https://lichess.org/training/0BZRP",
+        "game_url": "https://lichess.org/game/bYHklSHy#21",
+        "number": 7
+    },
+    {
+        "id": "01ZpR",
+        "fen": "2rq1rk1/1p3ppp/p4b2/n6b/3Pp3/P3B2P/1P1NBPP1/2RQ1RK1 b - - 1 18",
+        "side": "b",
+        "rating": 1608,
+        "themes": [
+            "crushing",
+            "opening",
+            "short"
+        ],
+        "category": "opening",
+        "category_label": "Дебют",
+        "title": "Решающий удар",
+        "difficulty": "Сложная",
+        "hint": "Развивайте фигуры и боритесь за центр.",
+        "solution": [
+            "c8c1",
+            "d1c1",
+            "h5e2"
+        ],
+        "line_san": [
+            "Rxc1",
+            "Qxc1",
+            "Bxe2"
+        ],
+        "first_move": "c8c1",
+        "first_san": "Rxc1",
+        "source": "https://lichess.org/training/01ZpR",
+        "game_url": "https://lichess.org/game/DHFroHMk#35",
+        "number": 8
+    },
+    {
+        "id": "0J6NL",
+        "fen": "r2qr1k1/5pbp/pn1Bb1p1/3p4/N3p3/1P2P3/P3BPPP/2RQ1RK1 w - - 4 18",
+        "side": "w",
+        "rating": 1694,
+        "themes": [
+            "advantage",
+            "master",
+            "opening",
+            "short"
+        ],
+        "category": "opening",
+        "category_label": "Дебют",
+        "title": "Перевес в дебюте",
+        "difficulty": "Сложная",
+        "hint": "Развивайте фигуры и боритесь за центр.",
+        "solution": [
+            "d6c7",
+            "b6a4",
+            "c7d8"
+        ],
+        "line_san": [
+            "Bc7",
+            "Nxa4",
+            "Bxd8"
+        ],
+        "first_move": "d6c7",
+        "first_san": "Bc7",
+        "source": "https://lichess.org/training/0J6NL",
+        "game_url": "https://lichess.org/game/aLesOiBM/black#34",
+        "number": 9
+    },
+    {
+        "id": "07ldo",
+        "fen": "r1bqk2r/ppp1b1p1/2np3p/4p3/4np1N/2NP4/PPPBBPPP/R2Q1RK1 w kq - 0 10",
+        "side": "w",
+        "rating": 1779,
+        "themes": [
+            "crushing",
+            "opening",
+            "short"
+        ],
+        "category": "opening",
+        "category_label": "Дебют",
+        "title": "Решающий удар",
+        "difficulty": "Сложная",
+        "hint": "Развивайте фигуры и боритесь за центр.",
+        "solution": [
+            "e2h5",
+            "e8f8",
+            "h4g6"
+        ],
+        "line_san": [
+            "Bh5+",
+            "Kf8",
+            "Ng6+"
+        ],
+        "first_move": "e2h5",
+        "first_san": "Bh5+",
+        "source": "https://lichess.org/training/07ldo",
+        "game_url": "https://lichess.org/game/Nq7bBmli/black#18",
+        "number": 10
+    },
+    {
+        "id": "0JP13",
+        "fen": "r2qkb1r/pp3ppp/4p3/3p3b/2Pn2P1/1PNB1N2/P4P2/R1BQK2R b KQkq - 0 11",
+        "side": "b",
+        "rating": 1916,
+        "themes": [
+            "advantage",
+            "opening",
+            "short"
+        ],
+        "category": "opening",
+        "category_label": "Дебют",
+        "title": "Перевес в дебюте",
+        "difficulty": "Высокая",
+        "hint": "Развивайте фигуры и боритесь за центр.",
+        "solution": [
+            "h5g4",
+            "d3e2",
+            "d4e2"
+        ],
+        "line_san": [
+            "Bxg4",
+            "Be2",
+            "Nxe2"
+        ],
+        "first_move": "h5g4",
+        "first_san": "Bxg4",
+        "source": "https://lichess.org/training/0JP13",
+        "game_url": "https://lichess.org/game/NiU0P46o#21",
+        "number": 11
+    },
+    {
+        "id": "07t3E",
+        "fen": "r1b1k2r/ppppqpp1/5n2/2b3B1/2Pn3p/2NP1NP1/PP2PPBP/R2QK2R b KQkq - 1 9",
+        "side": "b",
+        "rating": 2178,
+        "themes": [
+            "advancedPawn",
+            "advantage",
+            "opening",
+            "short"
+        ],
+        "category": "opening",
+        "category_label": "Дебют",
+        "title": "Проходная пешка",
+        "difficulty": "Высокая",
+        "hint": "Развивайте фигуры и боритесь за центр.",
+        "solution": [
+            "h4h3",
+            "e1g1",
+            "h3g2"
+        ],
+        "line_san": [
+            "h3",
+            "O-O",
+            "hxg2"
+        ],
+        "first_move": "h4h3",
+        "first_san": "h3",
+        "source": "https://lichess.org/training/07t3E",
+        "game_url": "https://lichess.org/game/VcPWLL7n#17",
+        "number": 12
+    },
+    {
+        "id": "0ABEy",
+        "fen": "2rr2k1/p4pp1/1p2pn1p/4N2P/3Q1PP1/8/PPq2P2/K2R3R w - - 3 22",
+        "side": "w",
+        "rating": 512,
+        "themes": [
+            "crushing",
+            "kingsideAttack",
+            "middlegame",
+            "short"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Решающий удар",
+        "difficulty": "Новичок",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "d4d8",
+            "c8d8",
+            "d1d8"
+        ],
+        "line_san": [
+            "Qxd8+",
+            "Rxd8",
+            "Rxd8+"
+        ],
+        "first_move": "d4d8",
+        "first_san": "Qxd8+",
+        "source": "https://lichess.org/training/0ABEy",
+        "game_url": "https://lichess.org/game/NbXSTLQk/black#42",
+        "number": 13
+    },
+    {
+        "id": "07duz",
+        "fen": "2r2rk1/2p3pp/2n1pq2/p2b4/3P4/P1Q2NP1/3R1PBP/4R1K1 b - - 3 22",
+        "side": "b",
+        "rating": 980,
+        "themes": [
+            "crushing",
+            "long",
+            "middlegame"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Решающий удар",
+        "difficulty": "Новичок",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "d5f3",
+            "c3f3",
+            "f6f3",
+            "g2f3",
+            "f8f3"
+        ],
+        "line_san": [
+            "Bxf3",
+            "Qxf3",
+            "Qxf3",
+            "Bxf3",
+            "Rxf3"
+        ],
+        "first_move": "d5f3",
+        "first_san": "Bxf3",
+        "source": "https://lichess.org/training/07duz",
+        "game_url": "https://lichess.org/game/fQEGTHeh#43",
+        "number": 14
+    },
+    {
+        "id": "08nAA",
+        "fen": "r1k2b1r/pp2n1pp/3Q4/3pP3/3p1n2/5N2/P2N1PPP/1Rq3K1 w - - 0 19",
+        "side": "w",
+        "rating": 1103,
+        "themes": [
+            "middlegame"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Лучший ход",
+        "difficulty": "Лёгкая",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "b1c1",
+            "e7c6",
+            "c1c6",
+            "b7c6",
+            "d6c6"
+        ],
+        "line_san": [
+            "Rxc1+",
+            "Nc6",
+            "Rxc6+",
+            "bxc6",
+            "Qxc6+"
+        ],
+        "first_move": "b1c1",
+        "first_san": "Rxc1+",
+        "source": "https://lichess.org/training/08nAA",
+        "game_url": "https://lichess.org/game/OVy5gE1i/black#36",
+        "number": 15
+    },
+    {
+        "id": "0IF93",
+        "fen": "r2qkb1r/pp3pp1/2n1p1p1/2pp4/3PnB2/2PBPP1P/PP4P1/RN1QK2R b KQkq - 0 10",
+        "side": "b",
+        "rating": 1202,
+        "themes": [
+            "crushing",
+            "long",
+            "middlegame"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Решающий удар",
+        "difficulty": "Лёгкая",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "d8h4",
+            "g2g3",
+            "e4g3",
+            "f4g3",
+            "h4g3"
+        ],
+        "line_san": [
+            "Qh4+",
+            "g3",
+            "Nxg3",
+            "Bxg3",
+            "Qxg3+"
+        ],
+        "first_move": "d8h4",
+        "first_san": "Qh4+",
+        "source": "https://lichess.org/training/0IF93",
+        "game_url": "https://lichess.org/game/Stmkhrum#19",
+        "number": 16
+    },
+    {
+        "id": "0KM29",
+        "fen": "3r1rk1/1p4pp/p4q2/8/P2N1Rb1/8/1B1Q2PP/R5K1 b - - 0 22",
+        "side": "b",
+        "rating": 1283,
+        "themes": [
+            "crushing",
+            "middlegame",
+            "short"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Решающий удар",
+        "difficulty": "Лёгкая",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "f6f4",
+            "d2f4",
+            "f8f4"
+        ],
+        "line_san": [
+            "Qxf4",
+            "Qxf4",
+            "Rxf4"
+        ],
+        "first_move": "f6f4",
+        "first_san": "Qxf4",
+        "source": "https://lichess.org/training/0KM29",
+        "game_url": "https://lichess.org/game/UUF6toZT#43",
+        "number": 17
+    },
+    {
+        "id": "0JEkd",
+        "fen": "r2q1rk1/6pp/p3p3/1p1pP3/3PpQ1b/1NP4b/PP4P1/R1B2RK1 w - - 0 19",
+        "side": "w",
+        "rating": 1353,
+        "themes": [
+            "advantage",
+            "kingsideAttack",
+            "long",
+            "middlegame"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Точный ход",
+        "difficulty": "Средняя",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "f4f8",
+            "d8f8",
+            "f1f8",
+            "a8f8",
+            "g2h3"
+        ],
+        "line_san": [
+            "Qxf8+",
+            "Qxf8",
+            "Rxf8+",
+            "Rxf8",
+            "gxh3"
+        ],
+        "first_move": "f4f8",
+        "first_san": "Qxf8+",
+        "source": "https://lichess.org/training/0JEkd",
+        "game_url": "https://lichess.org/game/JvDWMODN/black#36",
+        "number": 18
+    },
+    {
+        "id": "0Era1",
+        "fen": "r6k/1pp3p1/3p3p/pP2p1r1/P1B5/2PPqQ1P/8/R4R1K b - - 3 23",
+        "side": "b",
+        "rating": 1404,
+        "themes": [
+            "advantage",
+            "long",
+            "middlegame"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Точный ход",
+        "difficulty": "Средняя",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "g5g1",
+            "h1h2",
+            "e3f3",
+            "f1f3",
+            "g1a1"
+        ],
+        "line_san": [
+            "Rg1+",
+            "Kh2",
+            "Qxf3",
+            "Rxf3",
+            "Rxa1"
+        ],
+        "first_move": "g5g1",
+        "first_san": "Rg1+",
+        "source": "https://lichess.org/training/0Era1",
+        "game_url": "https://lichess.org/game/l6ESuErl#45",
+        "number": 19
+    },
+    {
+        "id": "09jTT",
+        "fen": "6rk/pQ2R1bp/5n2/2p1R3/2Pp4/1P1P1pP1/P4PK1/3q4 w - - 0 35",
+        "side": "w",
+        "rating": 1454,
+        "themes": [
+            "advantage",
+            "middlegame",
+            "short"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Точный ход",
+        "difficulty": "Средняя",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "b7f3",
+            "d1f3",
+            "g2f3"
+        ],
+        "line_san": [
+            "Qxf3",
+            "Qxf3+",
+            "Kxf3"
+        ],
+        "first_move": "b7f3",
+        "first_san": "Qxf3",
+        "source": "https://lichess.org/training/09jTT",
+        "game_url": "https://lichess.org/game/j9zLuhru/black#68",
+        "number": 20
+    },
+    {
+        "id": "058MZ",
+        "fen": "r2q1r1k/pp3pnp/5b2/2p5/3pB3/P2P3P/1PPQ4/2K1R1R1 w - - 2 26",
+        "side": "w",
+        "rating": 1502,
+        "themes": [
+            "crushing",
+            "long",
+            "middlegame"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Решающий удар",
+        "difficulty": "Средняя",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "d2h6",
+            "f6g5",
+            "g1g5",
+            "d8g5",
+            "h6g5"
+        ],
+        "line_san": [
+            "Qh6",
+            "Bg5+",
+            "Rxg5",
+            "Qxg5+",
+            "Qxg5"
+        ],
+        "first_move": "d2h6",
+        "first_san": "Qh6",
+        "source": "https://lichess.org/training/058MZ",
+        "game_url": "https://lichess.org/game/sT3pBPXg/black#50",
+        "number": 21
+    },
+    {
+        "id": "0Ly0C",
+        "fen": "r1b2rk1/2qn1ppp/p1Q1pb2/2p1N3/N1P2P2/1P2P3/PB4PP/R4RK1 b - - 0 15",
+        "side": "b",
+        "rating": 1555,
+        "themes": [
+            "advantage",
+            "master",
+            "middlegame",
+            "short"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Точный ход",
+        "difficulty": "Средняя",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "f6e5",
+            "c6c7",
+            "e5c7"
+        ],
+        "line_san": [
+            "Bxe5",
+            "Qxc7",
+            "Bxc7"
+        ],
+        "first_move": "f6e5",
+        "first_san": "Bxe5",
+        "source": "https://lichess.org/training/0Ly0C",
+        "game_url": "https://lichess.org/game/hpvzUlLa#29",
+        "number": 22
+    },
+    {
+        "id": "0PA41",
+        "fen": "4rr1k/1R2bp1p/4qp1Q/4pR2/4P3/3n2PP/2P5/7K w - - 0 26",
+        "side": "w",
+        "rating": 1599,
+        "themes": [
+            "crushing",
+            "long",
+            "middlegame"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Решающий удар",
+        "difficulty": "Средняя",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "f5h5",
+            "e6h3",
+            "h5h3",
+            "d3f2",
+            "h1g2"
+        ],
+        "line_san": [
+            "Rh5",
+            "Qxh3+",
+            "Rxh3",
+            "Nf2+",
+            "Kg2"
+        ],
+        "first_move": "f5h5",
+        "first_san": "Rh5",
+        "source": "https://lichess.org/training/0PA41",
+        "game_url": "https://lichess.org/game/4eML6zsw/black#50",
+        "number": 23
+    },
+    {
+        "id": "0Jwk1",
+        "fen": "r3qr2/ppp2pk1/1bn1b2p/3NP3/8/3Q1N1P/PP3PP1/R4RK1 w - - 2 18",
+        "side": "w",
+        "rating": 1643,
+        "themes": [
+            "advantage",
+            "master",
+            "middlegame",
+            "short"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Точный ход",
+        "difficulty": "Сложная",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "d5f6",
+            "f8h8",
+            "f6e8"
+        ],
+        "line_san": [
+            "Nf6",
+            "Rh8",
+            "Nxe8+"
+        ],
+        "first_move": "d5f6",
+        "first_san": "Nf6",
+        "source": "https://lichess.org/training/0Jwk1",
+        "game_url": "https://lichess.org/game/9KpS4dcW/black#34",
+        "number": 24
+    },
+    {
+        "id": "0Gl4W",
+        "fen": "2rq1rk1/pp4p1/1bn1b2p/4pp2/2P5/1BBP2NP/P4PP1/R2QR1K1 w - f6 0 22",
+        "side": "w",
+        "rating": 1680,
+        "themes": [
+            "advantage",
+            "long",
+            "middlegame"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Точный ход",
+        "difficulty": "Сложная",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "c4c5",
+            "e6b3",
+            "d1b3",
+            "g8h8",
+            "c5b6"
+        ],
+        "line_san": [
+            "c5",
+            "Bxb3",
+            "Qxb3+",
+            "Kh8",
+            "cxb6"
+        ],
+        "first_move": "c4c5",
+        "first_san": "c5",
+        "source": "https://lichess.org/training/0Gl4W",
+        "game_url": "https://lichess.org/game/Eyxr76yl/black#42",
+        "number": 25
+    },
+    {
+        "id": "0CCrc",
+        "fen": "r3k1r1/pp1n1p2/2p5/6Bp/3NP1bR/3B2n1/PPP3P1/R3K3 w Qq - 1 19",
+        "side": "w",
+        "rating": 1725,
+        "themes": [
+            "advantage",
+            "middlegame",
+            "short"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Точный ход",
+        "difficulty": "Сложная",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "g5f4",
+            "d7c5",
+            "f4g3"
+        ],
+        "line_san": [
+            "Bf4",
+            "Nc5",
+            "Bxg3"
+        ],
+        "first_move": "g5f4",
+        "first_san": "Bf4",
+        "source": "https://lichess.org/training/0CCrc",
+        "game_url": "https://lichess.org/game/vkMy6tAa/black#36",
+        "number": 26
+    },
+    {
+        "id": "0JY09",
+        "fen": "r6k/pb1p2pp/1p3r2/3N2q1/4Q3/P7/1P3PPP/3RR1K1 b - - 0 25",
+        "side": "b",
+        "rating": 1775,
+        "themes": [
+            "advantage",
+            "middlegame",
+            "short"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Точный ход",
+        "difficulty": "Сложная",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "f6e6",
+            "e4e6",
+            "d7e6"
+        ],
+        "line_san": [
+            "Re6",
+            "Qxe6",
+            "dxe6"
+        ],
+        "first_move": "f6e6",
+        "first_san": "Re6",
+        "source": "https://lichess.org/training/0JY09",
+        "game_url": "https://lichess.org/game/arncW6uj#49",
+        "number": 27
+    },
+    {
+        "id": "0ADGv",
+        "fen": "r1b2rk1/pp4qp/2p1p3/2P2n2/P2PN3/1P3QPP/1R3P2/4RBK1 b - - 0 27",
+        "side": "b",
+        "rating": 1824,
+        "themes": [
+            "advantage",
+            "middlegame",
+            "short"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Точный ход",
+        "difficulty": "Сложная",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "f5d4",
+            "f3d1",
+            "d4f3"
+        ],
+        "line_san": [
+            "Nxd4",
+            "Qd1",
+            "Nf3+"
+        ],
+        "first_move": "f5d4",
+        "first_san": "Nxd4",
+        "source": "https://lichess.org/training/0ADGv",
+        "game_url": "https://lichess.org/game/kZ5xGmwq#53",
+        "number": 28
+    },
+    {
+        "id": "0Ia3k",
+        "fen": "2b4k/p2p1rpp/n1pP1p2/2q2N2/6Q1/P6P/5PP1/1R4K1 w - - 2 27",
+        "side": "w",
+        "rating": 1893,
+        "themes": [
+            "advancedPawn",
+            "crushing",
+            "middlegame",
+            "quietMove",
+            "short"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Проходная пешка",
+        "difficulty": "Сложная",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "b1e1",
+            "a6c7",
+            "d6c7"
+        ],
+        "line_san": [
+            "Re1",
+            "Nc7",
+            "dxc7"
+        ],
+        "first_move": "b1e1",
+        "first_san": "Re1",
+        "source": "https://lichess.org/training/0Ia3k",
+        "game_url": "https://lichess.org/game/MSH5gvDd/black#52",
+        "number": 29
+    },
+    {
+        "id": "00nxI",
+        "fen": "r3kbnr/p5pp/2pp2q1/4n2b/2P1Pp2/P1N2N1P/4BP1R/1RBQK3 w kq - 0 22",
+        "side": "w",
+        "rating": 1939,
+        "themes": [
+            "advantage",
+            "long",
+            "middlegame"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Точный ход",
+        "difficulty": "Высокая",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "f3e5",
+            "g6g1",
+            "e1d2",
+            "g1d1",
+            "e2d1"
+        ],
+        "line_san": [
+            "Nxe5",
+            "Qg1+",
+            "Kd2",
+            "Qxd1+",
+            "Bxd1"
+        ],
+        "first_move": "f3e5",
+        "first_san": "Nxe5",
+        "source": "https://lichess.org/training/00nxI",
+        "game_url": "https://lichess.org/game/37X7my2n/black#42",
+        "number": 30
+    },
+    {
+        "id": "0Cn1G",
+        "fen": "6r1/1k1bqppp/3Qp3/1P1n1Pb1/P1R5/2N5/2P3PP/1K6 w - - 4 29",
+        "side": "w",
+        "rating": 1993,
+        "themes": [
+            "crushing",
+            "long",
+            "master",
+            "middlegame"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Решающий удар",
+        "difficulty": "Высокая",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "d6a6",
+            "b7b8",
+            "c3d5",
+            "e6d5",
+            "a6b6"
+        ],
+        "line_san": [
+            "Qa6+",
+            "Kb8",
+            "Nxd5",
+            "exd5",
+            "Qb6+"
+        ],
+        "first_move": "d6a6",
+        "first_san": "Qa6+",
+        "source": "https://lichess.org/training/0Cn1G",
+        "game_url": "https://lichess.org/game/oLdNf6gS/black#56",
+        "number": 31
+    },
+    {
+        "id": "08qFw",
+        "fen": "r4b1k/p7/1p3PQ1/3p1nP1/2pP2q1/2N1P3/PP1B1K1P/R7 b - - 2 25",
+        "side": "b",
+        "rating": 2058,
+        "themes": [
+            "crushing",
+            "long",
+            "master",
+            "middlegame"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Решающий удар",
+        "difficulty": "Высокая",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "f5h4",
+            "a1g1",
+            "g4f3",
+            "f2e1",
+            "h4g6"
+        ],
+        "line_san": [
+            "Nh4",
+            "Rg1",
+            "Qf3+",
+            "Ke1",
+            "Nxg6"
+        ],
+        "first_move": "f5h4",
+        "first_san": "Nh4",
+        "source": "https://lichess.org/training/08qFw",
+        "game_url": "https://lichess.org/game/pM8M5Fcd#49",
+        "number": 32
+    },
+    {
+        "id": "03RKX",
+        "fen": "Q6r/4kppp/4p3/4Pn2/5P2/p1P5/R2P2PP/1r3qNK w - - 3 26",
+        "side": "w",
+        "rating": 2116,
+        "themes": [
+            "advantage",
+            "middlegame",
+            "veryLong"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Точный ход",
+        "difficulty": "Высокая",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "a8a3",
+            "e7d7",
+            "a3a7",
+            "d7c6",
+            "a2a6",
+            "f1a6",
+            "a7a6"
+        ],
+        "line_san": [
+            "Qxa3+",
+            "Kd7",
+            "Qa7+",
+            "Kc6",
+            "Ra6+",
+            "Qxa6",
+            "Qxa6+"
+        ],
+        "first_move": "a8a3",
+        "first_san": "Qxa3+",
+        "source": "https://lichess.org/training/03RKX",
+        "game_url": "https://lichess.org/game/O1CreJeX/black#50",
+        "number": 33
+    },
+    {
+        "id": "0CZlk",
+        "fen": "2r2rk1/1p3pp1/pq2p2p/3pPP2/2n2B1b/2N2P2/P1P1Q3/2K3RR w - - 4 22",
+        "side": "w",
+        "rating": 2198,
+        "themes": [
+            "crushing",
+            "middlegame",
+            "veryLong"
+        ],
+        "category": "middlegame",
+        "category_label": "Миттельшпиль",
+        "title": "Решающий удар",
+        "difficulty": "Высокая",
+        "hint": "Сначала проверьте взятия, шахи и двойные удары.",
+        "solution": [
+            "g1g7",
+            "g8h8",
+            "e2h2",
+            "b6b2",
+            "c1d1",
+            "c4e3",
+            "f4e3"
+        ],
+        "line_san": [
+            "Rxg7+",
+            "Kh8",
+            "Qh2",
+            "Qb2+",
+            "Kd1",
+            "Ne3+",
+            "Bxe3"
+        ],
+        "first_move": "g1g7",
+        "first_san": "Rxg7+",
+        "source": "https://lichess.org/training/0CZlk",
+        "game_url": "https://lichess.org/game/0kAXJ3xG/black#42",
+        "number": 34
+    },
+    {
+        "id": "0CweW",
+        "fen": "4R3/pp5k/3p2B1/3P4/P1r2bP1/2r5/P7/1KR5 b - - 0 38",
+        "side": "b",
+        "rating": 476,
+        "themes": [
+            "advantage",
+            "endgame",
+            "hangingPiece",
+            "short"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Свободная фигура",
+        "difficulty": "Новичок",
+        "hint": "Проверьте, не осталась ли фигура без защиты.",
+        "solution": [
+            "h7g6",
+            "c1c3",
+            "c4c3"
+        ],
+        "line_san": [
+            "Kxg6",
+            "Rxc3",
+            "Rxc3"
+        ],
+        "first_move": "h7g6",
+        "first_san": "Kxg6",
+        "source": "https://lichess.org/training/0CweW",
+        "game_url": "https://lichess.org/game/i5ricZVm#75",
+        "number": 35
+    },
+    {
+        "id": "06Gkx",
+        "fen": "r5k1/p2n3p/2N3p1/2p3P1/2n1P2P/2N5/PPK5/5R2 b - - 1 36",
+        "side": "b",
+        "rating": 809,
+        "themes": [
+            "advantage",
+            "endgame",
+            "fork",
+            "master",
+            "short"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Вилка",
+        "difficulty": "Новичок",
+        "hint": "Одна фигура может атаковать сразу две цели.",
+        "solution": [
+            "c4e3",
+            "c2d3",
+            "e3f1"
+        ],
+        "line_san": [
+            "Ne3+",
+            "Kd3",
+            "Nxf1"
+        ],
+        "first_move": "c4e3",
+        "first_san": "Ne3+",
+        "source": "https://lichess.org/training/06Gkx",
+        "game_url": "https://lichess.org/game/6HTkx4L7#71",
+        "number": 36
+    },
+    {
+        "id": "059Mb",
+        "fen": "5k2/5p1p/p3bBp1/4P3/2r4P/8/R4PP1/6K1 b - - 2 42",
+        "side": "b",
+        "rating": 916,
+        "themes": [
+            "crushing",
+            "discoveredAttack",
+            "endgame",
+            "short"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Открытое нападение",
+        "difficulty": "Новичок",
+        "hint": "Освободите линию для скрытой атаки.",
+        "solution": [
+            "c4c1",
+            "g1h2",
+            "e6a2"
+        ],
+        "line_san": [
+            "Rc1+",
+            "Kh2",
+            "Bxa2"
+        ],
+        "first_move": "c4c1",
+        "first_san": "Rc1+",
+        "source": "https://lichess.org/training/059Mb",
+        "game_url": "https://lichess.org/game/XmtxClEG#83",
+        "number": 37
+    },
+    {
+        "id": "0CceV",
+        "fen": "8/2kb4/R7/2pB2K1/3p2p1/6Pp/P3r3/2R5 b - - 3 49",
+        "side": "b",
+        "rating": 978,
+        "themes": [
+            "advantage",
+            "endgame",
+            "fork",
+            "short"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Вилка",
+        "difficulty": "Новичок",
+        "hint": "Одна фигура может атаковать сразу две цели.",
+        "solution": [
+            "e2e5",
+            "g5f4",
+            "e5d5"
+        ],
+        "line_san": [
+            "Re5+",
+            "Kf4",
+            "Rxd5"
+        ],
+        "first_move": "e2e5",
+        "first_san": "Re5+",
+        "source": "https://lichess.org/training/0CceV",
+        "game_url": "https://lichess.org/game/v0XcQ8vQ#97",
+        "number": 38
+    },
+    {
+        "id": "0DOgL",
+        "fen": "r1b2b1r/1pp1nkpp/p7/8/3Q1P2/4n2P/PPP3P1/RNB1K2R b KQ - 2 11",
+        "side": "b",
+        "rating": 1043,
+        "themes": [
+            "crushing",
+            "fork",
+            "opening",
+            "short"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Вилка",
+        "difficulty": "Лёгкая",
+        "hint": "Одна фигура может атаковать сразу две цели.",
+        "solution": [
+            "e3c2",
+            "e1f2",
+            "c2d4"
+        ],
+        "line_san": [
+            "Nxc2+",
+            "Kf2",
+            "Nxd4"
+        ],
+        "first_move": "e3c2",
+        "first_san": "Nxc2+",
+        "source": "https://lichess.org/training/0DOgL",
+        "game_url": "https://lichess.org/game/ap76U0y2#21",
+        "number": 39
+    },
+    {
+        "id": "0E7PI",
+        "fen": "4r1k1/pp1qrpp1/3b3p/2P5/2N5/3QBN1P/PP3PP1/R5K1 b - - 0 17",
+        "side": "b",
+        "rating": 1102,
+        "themes": [
+            "advantage",
+            "discoveredAttack",
+            "middlegame",
+            "short"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Открытое нападение",
+        "difficulty": "Лёгкая",
+        "hint": "Освободите линию для скрытой атаки.",
+        "solution": [
+            "d6h2",
+            "g1h2",
+            "d7d3"
+        ],
+        "line_san": [
+            "Bh2+",
+            "Kxh2",
+            "Qxd3"
+        ],
+        "first_move": "d6h2",
+        "first_san": "Bh2+",
+        "source": "https://lichess.org/training/0E7PI",
+        "game_url": "https://lichess.org/game/Y3FIuiI4#33",
+        "number": 40
+    },
+    {
+        "id": "00Aas",
+        "fen": "3r1rk1/1p2q1pp/5p2/8/1P1n4/6Q1/PPBB1PPP/R4RK1 b - - 0 20",
+        "side": "b",
+        "rating": 1145,
+        "themes": [
+            "crushing",
+            "fork",
+            "long",
+            "middlegame"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Вилка",
+        "difficulty": "Лёгкая",
+        "hint": "Одна фигура может атаковать сразу две цели.",
+        "solution": [
+            "d4e2",
+            "g1h1",
+            "e2g3",
+            "f2g3",
+            "d8d2"
+        ],
+        "line_san": [
+            "Ne2+",
+            "Kh1",
+            "Nxg3+",
+            "fxg3",
+            "Rxd2"
+        ],
+        "first_move": "d4e2",
+        "first_san": "Ne2+",
+        "source": "https://lichess.org/training/00Aas",
+        "game_url": "https://lichess.org/game/wYjuq3zz#39",
+        "number": 41
+    },
+    {
+        "id": "052Vz",
+        "fen": "7r/1kp1q1b1/pp2p1p1/4p2p/P3P3/2N1Q2P/1PP2PP1/2KR4 b - - 0 22",
+        "side": "b",
+        "rating": 1187,
+        "themes": [
+            "crushing",
+            "endgame",
+            "pin",
+            "short"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Связка",
+        "difficulty": "Лёгкая",
+        "hint": "Свяжите фигуру с более ценной целью.",
+        "solution": [
+            "g7h6",
+            "e3h6",
+            "h8h6"
+        ],
+        "line_san": [
+            "Bh6",
+            "Qxh6",
+            "Rxh6"
+        ],
+        "first_move": "g7h6",
+        "first_san": "Bh6",
+        "source": "https://lichess.org/training/052Vz",
+        "game_url": "https://lichess.org/game/m17TFT2T#43",
+        "number": 42
+    },
+    {
+        "id": "03f5q",
+        "fen": "2qr1r2/pQ1n2k1/1p4p1/4p2p/1P6/5NP1/P2R2K1/5R2 w - - 3 32",
+        "side": "w",
+        "rating": 1234,
+        "themes": [
+            "advantage",
+            "capturingDefender",
+            "middlegame",
+            "short"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Устранение защитника",
+        "difficulty": "Лёгкая",
+        "hint": "Уберите защитника ключевого поля.",
+        "solution": [
+            "b7c8",
+            "d8c8",
+            "d2d7"
+        ],
+        "line_san": [
+            "Qxc8",
+            "Rxc8",
+            "Rxd7+"
+        ],
+        "first_move": "b7c8",
+        "first_san": "Qxc8",
+        "source": "https://lichess.org/training/03f5q",
+        "game_url": "https://lichess.org/game/XFiZnahK/black#62",
+        "number": 43
+    },
+    {
+        "id": "00h41",
+        "fen": "4Q3/p3r3/1pp1k1pR/5p2/4p1q1/8/PP3P2/5K2 w - - 4 47",
+        "side": "w",
+        "rating": 1280,
+        "themes": [
+            "advantage",
+            "endgame",
+            "fork",
+            "short"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Вилка",
+        "difficulty": "Лёгкая",
+        "hint": "Одна фигура может атаковать сразу две цели.",
+        "solution": [
+            "h6g6",
+            "g4g6",
+            "e8g6"
+        ],
+        "line_san": [
+            "Rxg6+",
+            "Qxg6",
+            "Qxg6+"
+        ],
+        "first_move": "h6g6",
+        "first_san": "Rxg6+",
+        "source": "https://lichess.org/training/00h41",
+        "game_url": "https://lichess.org/game/CgyFo5ok/black#92",
+        "number": 44
+    },
+    {
+        "id": "06Wx4",
+        "fen": "1r4k1/5p1p/RB4p1/p7/4P3/2b2P2/P5PP/6K1 b - - 3 30",
+        "side": "b",
+        "rating": 1318,
+        "themes": [
+            "attraction",
+            "crushing",
+            "endgame",
+            "fork",
+            "long",
+            "sacrifice"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Вилка",
+        "difficulty": "Средняя",
+        "hint": "Одна фигура может атаковать сразу две цели.",
+        "solution": [
+            "b8b6",
+            "a6b6",
+            "c3d4",
+            "g1f1",
+            "d4b6"
+        ],
+        "line_san": [
+            "Rxb6",
+            "Rxb6",
+            "Bd4+",
+            "Kf1",
+            "Bxb6"
+        ],
+        "first_move": "b8b6",
+        "first_san": "Rxb6",
+        "source": "https://lichess.org/training/06Wx4",
+        "game_url": "https://lichess.org/game/O37ht06c#59",
+        "number": 45
+    },
+    {
+        "id": "0Ai5G",
+        "fen": "r4rk1/2p2p1p/p3q1p1/1pR2b2/8/1B3Q2/PP3P1P/RN4K1 b - - 0 21",
+        "side": "b",
+        "rating": 1365,
+        "themes": [
+            "crushing",
+            "kingsideAttack",
+            "long",
+            "middlegame",
+            "pin"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Связка",
+        "difficulty": "Средняя",
+        "hint": "Свяжите фигуру с более ценной целью.",
+        "solution": [
+            "e6e1",
+            "g1g2",
+            "f5e4",
+            "b3d5",
+            "e4f3"
+        ],
+        "line_san": [
+            "Qe1+",
+            "Kg2",
+            "Be4",
+            "Bd5",
+            "Bxf3+"
+        ],
+        "first_move": "e6e1",
+        "first_san": "Qe1+",
+        "source": "https://lichess.org/training/0Ai5G",
+        "game_url": "https://lichess.org/game/THoYbcF9#41",
+        "number": 46
+    },
+    {
+        "id": "09XCZ",
+        "fen": "2kr3r/pb6/1p2Rp2/3p4/3Q1Pn1/1N4P1/PPq3B1/R5K1 w - - 0 22",
+        "side": "w",
+        "rating": 1404,
+        "themes": [
+            "crushing",
+            "middlegame",
+            "pin",
+            "short"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Связка",
+        "difficulty": "Средняя",
+        "hint": "Свяжите фигуру с более ценной целью.",
+        "solution": [
+            "a1c1",
+            "c2c1",
+            "b3c1"
+        ],
+        "line_san": [
+            "Rc1",
+            "Qxc1+",
+            "Nxc1"
+        ],
+        "first_move": "a1c1",
+        "first_san": "Rc1",
+        "source": "https://lichess.org/training/09XCZ",
+        "game_url": "https://lichess.org/game/bJJnXz46/black#42",
+        "number": 47
+    },
+    {
+        "id": "04MDt",
+        "fen": "8/5R2/p1r2bp1/5k1p/3B1P1P/6P1/3K4/8 b - - 3 49",
+        "side": "b",
+        "rating": 1454,
+        "themes": [
+            "crushing",
+            "endgame",
+            "master",
+            "pin",
+            "short"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Связка",
+        "difficulty": "Средняя",
+        "hint": "Свяжите фигуру с более ценной целью.",
+        "solution": [
+            "c6d6",
+            "d2e3",
+            "d6d4"
+        ],
+        "line_san": [
+            "Rd6",
+            "Ke3",
+            "Rxd4"
+        ],
+        "first_move": "c6d6",
+        "first_san": "Rd6",
+        "source": "https://lichess.org/training/04MDt",
+        "game_url": "https://lichess.org/game/i6Z7MF3V#97",
+        "number": 48
+    },
+    {
+        "id": "05ovL",
+        "fen": "r3r1k1/1bp2p2/1p4pp/p7/Pb2NPnq/1P1P4/2P1Q1BP/B2R1RK1 w - - 1 23",
+        "side": "w",
+        "rating": 1502,
+        "themes": [
+            "attraction",
+            "crushing",
+            "fork",
+            "master",
+            "middlegame",
+            "sacrifice",
+            "veryLong"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Вилка",
+        "difficulty": "Средняя",
+        "hint": "Одна фигура может атаковать сразу две цели.",
+        "solution": [
+            "e2g4",
+            "h4g4",
+            "e4f6",
+            "g8f8",
+            "f6g4",
+            "b7g2",
+            "g1g2"
+        ],
+        "line_san": [
+            "Qxg4",
+            "Qxg4",
+            "Nf6+",
+            "Kf8",
+            "Nxg4",
+            "Bxg2",
+            "Kxg2"
+        ],
+        "first_move": "e2g4",
+        "first_san": "Qxg4",
+        "source": "https://lichess.org/training/05ovL",
+        "game_url": "https://lichess.org/game/R7shnBIu/black#44",
+        "number": 49
+    },
+    {
+        "id": "07Z0P",
+        "fen": "2r2rk1/1p4bp/6p1/pP1qpp2/6PP/P1n1BQ2/2B2R2/5RK1 w - - 1 29",
+        "side": "w",
+        "rating": 1551,
+        "themes": [
+            "advantage",
+            "long",
+            "master",
+            "middlegame",
+            "pin"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Связка",
+        "difficulty": "Средняя",
+        "hint": "Свяжите фигуру с более ценной целью.",
+        "solution": [
+            "f3d5",
+            "c3d5",
+            "c2b3",
+            "g8h8",
+            "b3d5"
+        ],
+        "line_san": [
+            "Qxd5+",
+            "Nxd5",
+            "Bb3",
+            "Kh8",
+            "Bxd5"
+        ],
+        "first_move": "f3d5",
+        "first_san": "Qxd5+",
+        "source": "https://lichess.org/training/07Z0P",
+        "game_url": "https://lichess.org/game/Q1fUYAK1/black#56",
+        "number": 50
+    },
+    {
+        "id": "0Fq3v",
+        "fen": "r2q1rk1/p2n2pp/1ppb2p1/3p4/3P4/2Q2PP1/PP1NP1BK/R1B1R3 b - - 0 15",
+        "side": "b",
+        "rating": 1598,
+        "themes": [
+            "advantage",
+            "deflection",
+            "middlegame",
+            "pin",
+            "short"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Связка",
+        "difficulty": "Средняя",
+        "hint": "Свяжите фигуру с более ценной целью.",
+        "solution": [
+            "d8h4",
+            "h2g1",
+            "d6g3"
+        ],
+        "line_san": [
+            "Qh4+",
+            "Kg1",
+            "Bxg3"
+        ],
+        "first_move": "d8h4",
+        "first_san": "Qh4+",
+        "source": "https://lichess.org/training/0Fq3v",
+        "game_url": "https://lichess.org/game/I1QFqJd9#29",
+        "number": 51
+    },
+    {
+        "id": "0D0b2",
+        "fen": "2r4r/p2qp1k1/1pP2pp1/8/4B3/3P2PP/1Q2P2K/1RR5 b - - 0 28",
+        "side": "b",
+        "rating": 1646,
+        "themes": [
+            "advantage",
+            "deflection",
+            "middlegame",
+            "short"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Отвлечение",
+        "difficulty": "Сложная",
+        "hint": "Отвлеките защитника от ключевого поля.",
+        "solution": [
+            "d7h3",
+            "h2g1",
+            "h3g3"
+        ],
+        "line_san": [
+            "Qxh3+",
+            "Kg1",
+            "Qxg3+"
+        ],
+        "first_move": "d7h3",
+        "first_san": "Qxh3+",
+        "source": "https://lichess.org/training/0D0b2",
+        "game_url": "https://lichess.org/game/smcb4mKP#55",
+        "number": 52
+    },
+    {
+        "id": "02AoV",
+        "fen": "8/pp6/2p5/PP3pp1/3k3p/4p2P/7P/4K3 w - - 0 43",
+        "side": "w",
+        "rating": 1688,
+        "themes": [
+            "advancedPawn",
+            "crushing",
+            "deflection",
+            "endgame",
+            "long",
+            "pawnEndgame"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Отвлечение",
+        "difficulty": "Сложная",
+        "hint": "Отвлеките защитника от ключевого поля.",
+        "solution": [
+            "a5a6",
+            "b7a6",
+            "b5c6",
+            "d4c5",
+            "c6c7"
+        ],
+        "line_san": [
+            "a6",
+            "bxa6",
+            "bxc6",
+            "Kc5",
+            "c7"
+        ],
+        "first_move": "a5a6",
+        "first_san": "a6",
+        "source": "https://lichess.org/training/02AoV",
+        "game_url": "https://lichess.org/game/iivBO1u5/black#84",
+        "number": 53
+    },
+    {
+        "id": "0FoeF",
+        "fen": "rn2k2r/2q1bppp/p3p3/1p6/6n1/1BN1Bb2/PP2QPPP/2RR2K1 w kq - 0 15",
+        "side": "w",
+        "rating": 1741,
+        "themes": [
+            "advantage",
+            "fork",
+            "long",
+            "middlegame"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Вилка",
+        "difficulty": "Сложная",
+        "hint": "Одна фигура может атаковать сразу две цели.",
+        "solution": [
+            "e2f3",
+            "c7h2",
+            "g1f1",
+            "g4e3",
+            "f2e3"
+        ],
+        "line_san": [
+            "Qxf3",
+            "Qxh2+",
+            "Kf1",
+            "Nxe3+",
+            "fxe3"
+        ],
+        "first_move": "e2f3",
+        "first_san": "Qxf3",
+        "source": "https://lichess.org/training/0FoeF",
+        "game_url": "https://lichess.org/game/CVmOjwYO/black#28",
+        "number": 54
+    },
+    {
+        "id": "0BCru",
+        "fen": "r1b2rk1/pp3pp1/2pb2qp/8/2B1Nn2/2PP1Q1P/PP3PP1/R1B2RK1 b - - 6 15",
+        "side": "b",
+        "rating": 1807,
+        "themes": [
+            "crushing",
+            "kingsideAttack",
+            "long",
+            "opening",
+            "pin"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Связка",
+        "difficulty": "Сложная",
+        "hint": "Свяжите фигуру с более ценной целью.",
+        "solution": [
+            "f4h3",
+            "g1h1",
+            "c8g4",
+            "f3h3",
+            "g4h3"
+        ],
+        "line_san": [
+            "Nxh3+",
+            "Kh1",
+            "Bg4",
+            "Qxh3",
+            "Bxh3"
+        ],
+        "first_move": "f4h3",
+        "first_san": "Nxh3+",
+        "source": "https://lichess.org/training/0BCru",
+        "game_url": "https://lichess.org/game/pXA6jiOg#29",
+        "number": 55
+    },
+    {
+        "id": "07kgQ",
+        "fen": "2r3k1/1b3p1p/p3pb2/1p2N1p1/1P6/P1n4P/5PP1/2R1RBK1 b - - 1 27",
+        "side": "b",
+        "rating": 1889,
+        "themes": [
+            "advantage",
+            "discoveredAttack",
+            "long",
+            "master",
+            "middlegame"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Открытое нападение",
+        "difficulty": "Сложная",
+        "hint": "Освободите линию для скрытой атаки.",
+        "solution": [
+            "f6e5",
+            "e1e5",
+            "c3e2",
+            "f1e2",
+            "c8c1"
+        ],
+        "line_san": [
+            "Bxe5",
+            "Rxe5",
+            "Ne2+",
+            "Bxe2",
+            "Rxc1+"
+        ],
+        "first_move": "f6e5",
+        "first_san": "Bxe5",
+        "source": "https://lichess.org/training/07kgQ",
+        "game_url": "https://lichess.org/game/xEvruKLW#53",
+        "number": 56
+    },
+    {
+        "id": "04tot",
+        "fen": "8/2Q2qk1/p5p1/3N3p/P3p3/4P1PP/3n2K1/8 w - - 2 37",
+        "side": "w",
+        "rating": 1950,
+        "themes": [
+            "advantage",
+            "endgame",
+            "fork",
+            "short"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Вилка",
+        "difficulty": "Высокая",
+        "hint": "Одна фигура может атаковать сразу две цели.",
+        "solution": [
+            "c7c3",
+            "g7g8",
+            "c3d2"
+        ],
+        "line_san": [
+            "Qc3+",
+            "Kg8",
+            "Qxd2"
+        ],
+        "first_move": "c7c3",
+        "first_san": "Qc3+",
+        "source": "https://lichess.org/training/04tot",
+        "game_url": "https://lichess.org/game/auWg13GF/black#72",
+        "number": 57
+    },
+    {
+        "id": "0Ep7A",
+        "fen": "r1b2rk1/pp1nbppp/4p3/3pP3/3B4/q7/3NBPPP/2RQ1RK1 w - - 1 15",
+        "side": "w",
+        "rating": 2043,
+        "themes": [
+            "advantage",
+            "long",
+            "master",
+            "opening",
+            "trappedPiece"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Запертая фигура",
+        "difficulty": "Высокая",
+        "hint": "Найдите фигуру, у которой нет безопасных полей.",
+        "solution": [
+            "c1a1",
+            "a3b4",
+            "a1a4",
+            "b4d4",
+            "a4d4"
+        ],
+        "line_san": [
+            "Ra1",
+            "Qb4",
+            "Ra4",
+            "Qxd4",
+            "Rxd4"
+        ],
+        "first_move": "c1a1",
+        "first_san": "Ra1",
+        "source": "https://lichess.org/training/0Ep7A",
+        "game_url": "https://lichess.org/game/mHxDIyow/black#28",
+        "number": 58
+    },
+    {
+        "id": "0FeSD",
+        "fen": "4bk2/p1R5/1p3PP1/6P1/5K2/3p4/8/r7 w - - 0 47",
+        "side": "w",
+        "rating": 2120,
+        "themes": [
+            "advancedPawn",
+            "crushing",
+            "endgame",
+            "pin",
+            "short"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Связка",
+        "difficulty": "Высокая",
+        "hint": "Свяжите фигуру с более ценной целью.",
+        "solution": [
+            "g6g7",
+            "f8g8",
+            "c7c8"
+        ],
+        "line_san": [
+            "g7+",
+            "Kg8",
+            "Rc8"
+        ],
+        "first_move": "g6g7",
+        "first_san": "g7+",
+        "source": "https://lichess.org/training/0FeSD",
+        "game_url": "https://lichess.org/game/SjJ0z2dw/black#92",
+        "number": 59
+    },
+    {
+        "id": "0AagP",
+        "fen": "r5k1/2p3pp/p4r2/4Rb2/8/2q2P2/P5PP/R1BQ2K1 w - - 0 20",
+        "side": "w",
+        "rating": 2199,
+        "themes": [
+            "crushing",
+            "fork",
+            "long",
+            "middlegame"
+        ],
+        "category": "tactics",
+        "category_label": "Тактика",
+        "title": "Вилка",
+        "difficulty": "Высокая",
+        "hint": "Одна фигура может атаковать сразу две цели.",
+        "solution": [
+            "d1d5",
+            "f5e6",
+            "e5e6",
+            "f6e6",
+            "d5e6"
+        ],
+        "line_san": [
+            "Qd5+",
+            "Be6",
+            "Rxe6",
+            "Rxe6",
+            "Qxe6+"
+        ],
+        "first_move": "d1d5",
+        "first_san": "Qd5+",
+        "source": "https://lichess.org/training/0AagP",
+        "game_url": "https://lichess.org/game/WQ3CnL5g/black#38",
+        "number": 60
+    },
+    {
+        "id": "0HXnI",
+        "fen": "8/7p/7P/p1pk2p1/P1pP2P1/2P1K3/8/8 w - - 0 40",
+        "side": "w",
+        "rating": 784,
+        "themes": [
+            "crushing",
+            "defensiveMove",
+            "endgame",
+            "pawnEndgame",
+            "short"
+        ],
+        "category": "defense",
+        "category_label": "Защита",
+        "title": "Решающий удар",
+        "difficulty": "Новичок",
+        "hint": "Ищите ресурс, который снимает угрозу. Считайте шахи и взятия соперника.",
+        "solution": [
+            "d4c5",
+            "d5c5",
+            "e3e4"
+        ],
+        "line_san": [
+            "dxc5",
+            "Kxc5",
+            "Ke4"
+        ],
+        "first_move": "d4c5",
+        "first_san": "dxc5",
+        "source": "https://lichess.org/training/0HXnI",
+        "game_url": "https://lichess.org/game/MIMu1vFZ/black#78",
+        "number": 61
+    },
+    {
+        "id": "04Zsc",
+        "fen": "8/6p1/3p1k1p/3P4/4P1P1/2b4P/2K5/8 w - - 1 50",
+        "side": "w",
+        "rating": 1262,
+        "themes": [
+            "crushing",
+            "defensiveMove",
+            "endgame",
+            "hangingPiece",
+            "short"
+        ],
+        "category": "defense",
+        "category_label": "Защита",
+        "title": "Свободная фигура",
+        "difficulty": "Лёгкая",
+        "hint": "Ищите ресурс, который снимает угрозу. Считайте шахи и взятия соперника.",
+        "solution": [
+            "c2c3",
+            "f6e5",
+            "c3d3"
+        ],
+        "line_san": [
+            "Kxc3",
+            "Ke5",
+            "Kd3"
+        ],
+        "first_move": "c2c3",
+        "first_san": "Kxc3",
+        "source": "https://lichess.org/training/04Zsc",
+        "game_url": "https://lichess.org/game/89B5Xu0C/black#98",
+        "number": 62
+    },
+    {
+        "id": "018FT",
+        "fen": "8/6k1/p7/4P3/2q3Q1/6PK/8/8 b - - 1 49",
+        "side": "b",
+        "rating": 1440,
+        "themes": [
+            "crushing",
+            "defensiveMove",
+            "endgame",
+            "long",
+            "queenEndgame",
+            "quietMove"
+        ],
+        "category": "defense",
+        "category_label": "Защита",
+        "title": "Тихий ход",
+        "difficulty": "Средняя",
+        "hint": "Ищите ресурс, который снимает угрозу. Считайте шахи и взятия соперника.",
+        "solution": [
+            "c4g4",
+            "h3g4",
+            "a6a5",
+            "g4f5",
+            "a5a4"
+        ],
+        "line_san": [
+            "Qxg4+",
+            "Kxg4",
+            "a5",
+            "Kf5",
+            "a4"
+        ],
+        "first_move": "c4g4",
+        "first_san": "Qxg4+",
+        "source": "https://lichess.org/training/018FT",
+        "game_url": "https://lichess.org/game/BLM9X7kk#97",
+        "number": 63
+    },
+    {
+        "id": "06l5X",
+        "fen": "5r2/1k3p1p/4q3/R7/3p4/P4Q2/1P3PPP/6K1 b - - 2 31",
+        "side": "b",
+        "rating": 1606,
+        "themes": [
+            "advantage",
+            "defensiveMove",
+            "endgame",
+            "short"
+        ],
+        "category": "defense",
+        "category_label": "Защита",
+        "title": "Защита",
+        "difficulty": "Сложная",
+        "hint": "Ищите ресурс, который снимает угрозу. Считайте шахи и взятия соперника.",
+        "solution": [
+            "b7b6",
+            "g2g3",
+            "b6a5"
+        ],
+        "line_san": [
+            "Kb6",
+            "g3",
+            "Kxa5"
+        ],
+        "first_move": "b7b6",
+        "first_san": "Kb6",
+        "source": "https://lichess.org/training/06l5X",
+        "game_url": "https://lichess.org/game/5JW9lK9c#61",
+        "number": 64
+    },
+    {
+        "id": "0CGLV",
+        "fen": "4r1k1/pp3p1p/1qpb1p2/3p4/3P1r2/1PPQ3P/P2N2P1/R4R1K w - - 3 20",
+        "side": "w",
+        "rating": 1722,
+        "themes": [
+            "clearance",
+            "crushing",
+            "defensiveMove",
+            "long",
+            "middlegame"
+        ],
+        "category": "defense",
+        "category_label": "Защита",
+        "title": "Освобождение линии",
+        "difficulty": "Сложная",
+        "hint": "Ищите ресурс, который снимает угрозу. Считайте шахи и взятия соперника.",
+        "solution": [
+            "d3g3",
+            "g8f8",
+            "f1f4",
+            "b6c7",
+            "a1f1"
+        ],
+        "line_san": [
+            "Qg3+",
+            "Kf8",
+            "Rxf4",
+            "Qc7",
+            "Raf1"
+        ],
+        "first_move": "d3g3",
+        "first_san": "Qg3+",
+        "source": "https://lichess.org/training/0CGLV",
+        "game_url": "https://lichess.org/game/PHvt8ylq/black#38",
+        "number": 65
+    },
+    {
+        "id": "0KRvF",
+        "fen": "8/p7/8/4k3/PPK1p3/8/8/8 b - - 0 48",
+        "side": "b",
+        "rating": 1826,
+        "themes": [
+            "advancedPawn",
+            "crushing",
+            "defensiveMove",
+            "endgame",
+            "pawnEndgame",
+            "veryLong"
+        ],
+        "category": "defense",
+        "category_label": "Защита",
+        "title": "Проходная пешка",
+        "difficulty": "Сложная",
+        "hint": "Ищите ресурс, который снимает угрозу. Считайте шахи и взятия соперника.",
+        "solution": [
+            "e5f4",
+            "b4b5",
+            "e4e3",
+            "c4d3",
+            "f4f3",
+            "a4a5",
+            "e3e2",
+            "d3d2",
+            "f3f2"
+        ],
+        "line_san": [
+            "Kf4",
+            "b5",
+            "e3",
+            "Kd3",
+            "Kf3",
+            "a5",
+            "e2",
+            "Kd2",
+            "Kf2"
+        ],
+        "first_move": "e5f4",
+        "first_san": "Kf4",
+        "source": "https://lichess.org/training/0KRvF",
+        "game_url": "https://lichess.org/game/HsDmpclI#95",
+        "number": 66
+    },
+    {
+        "id": "0KpTv",
+        "fen": "3r2k1/1p5p/p5p1/2Pbp3/5B2/P1P4P/5PP1/4R1K1 b - - 0 32",
+        "side": "b",
+        "rating": 1915,
+        "themes": [
+            "crushing",
+            "defensiveMove",
+            "endgame",
+            "hangingPiece",
+            "short"
+        ],
+        "category": "defense",
+        "category_label": "Защита",
+        "title": "Свободная фигура",
+        "difficulty": "Высокая",
+        "hint": "Ищите ресурс, который снимает угрозу. Считайте шахи и взятия соперника.",
+        "solution": [
+            "e5f4",
+            "e1d1",
+            "d8d7"
+        ],
+        "line_san": [
+            "exf4",
+            "Rd1",
+            "Rd7"
+        ],
+        "first_move": "e5f4",
+        "first_san": "exf4",
+        "source": "https://lichess.org/training/0KpTv",
+        "game_url": "https://lichess.org/game/ocMl5lIp#63",
+        "number": 67
+    },
+    {
+        "id": "0KZy0",
+        "fen": "3r4/2p1k3/1p3bPp/p2B4/2P3P1/1P6/3K4/3R4 b - - 0 39",
+        "side": "b",
+        "rating": 2004,
+        "themes": [
+            "crushing",
+            "defensiveMove",
+            "endgame",
+            "exposedKing",
+            "master",
+            "pin",
+            "veryLong"
+        ],
+        "category": "defense",
+        "category_label": "Защита",
+        "title": "Связка",
+        "difficulty": "Высокая",
+        "hint": "Ищите ресурс, который снимает угрозу. Считайте шахи и взятия соперника.",
+        "solution": [
+            "c7c6",
+            "d1e1",
+            "e7f8",
+            "e1e6",
+            "f6g5",
+            "d2c3",
+            "c6d5"
+        ],
+        "line_san": [
+            "c6",
+            "Re1+",
+            "Kf8",
+            "Re6",
+            "Bg5+",
+            "Kc3",
+            "cxd5"
+        ],
+        "first_move": "c7c6",
+        "first_san": "c6",
+        "source": "https://lichess.org/training/0KZy0",
+        "game_url": "https://lichess.org/game/AbxPrYcQ#77",
+        "number": 68
+    },
+    {
+        "id": "0LM7W",
+        "fen": "4R3/5pk1/p2b1rp1/3P4/7q/1P5Q/P4PB1/6K1 b - - 1 44",
+        "side": "b",
+        "rating": 2091,
+        "themes": [
+            "crushing",
+            "defensiveMove",
+            "endgame",
+            "master",
+            "short"
+        ],
+        "category": "defense",
+        "category_label": "Защита",
+        "title": "Решающий удар",
+        "difficulty": "Высокая",
+        "hint": "Ищите ресурс, который снимает угрозу. Считайте шахи и взятия соперника.",
+        "solution": [
+            "h4f2",
+            "g1h1",
+            "d6f8"
+        ],
+        "line_san": [
+            "Qxf2+",
+            "Kh1",
+            "Bf8"
+        ],
+        "first_move": "h4f2",
+        "first_san": "Qxf2+",
+        "source": "https://lichess.org/training/0LM7W",
+        "game_url": "https://lichess.org/game/12gFwB3R#87",
+        "number": 69
+    },
+    {
+        "id": "0GxSg",
+        "fen": "r1b1k2r/pppp1p1p/2n1q1p1/8/2P2P2/1P1P1Nn1/PQ4BP/RN2K2R w KQkq - 1 14",
+        "side": "w",
+        "rating": 2199,
+        "themes": [
+            "advantage",
+            "defensiveMove",
+            "middlegame",
+            "short"
+        ],
+        "category": "defense",
+        "category_label": "Защита",
+        "title": "Защита",
+        "difficulty": "Высокая",
+        "hint": "Ищите ресурс, который снимает угрозу. Считайте шахи и взятия соперника.",
+        "solution": [
+            "e1d1",
+            "e6e2",
+            "b2e2"
+        ],
+        "line_san": [
+            "Kd1",
+            "Qe2+",
+            "Qxe2+"
+        ],
+        "first_move": "e1d1",
+        "first_san": "Kd1",
+        "source": "https://lichess.org/training/0GxSg",
+        "game_url": "https://lichess.org/game/29JTRZYg/black#26",
+        "number": 70
+    },
+    {
+        "id": "04tL4",
+        "fen": "4r2k/pb4p1/1pp4p/5B2/3q1b2/7P/PP2RPP1/4R1K1 w - - 0 26",
+        "side": "w",
+        "rating": 399,
+        "themes": [
+            "mate",
+            "mateIn1",
+            "middlegame",
+            "oneMove",
+            "pillsburysMate"
+        ],
+        "category": "mate",
+        "category_label": "Мат",
+        "title": "Мат в 1",
+        "difficulty": "Новичок",
+        "hint": "Ищите форсированный мат: шах, отрезание полей, жертва.",
+        "solution": [
+            "e2e8"
+        ],
+        "line_san": [
+            "Rxe8#"
+        ],
+        "first_move": "e2e8",
+        "first_san": "Rxe8#",
+        "source": "https://lichess.org/training/04tL4",
+        "game_url": "https://lichess.org/game/Kk7jdxAI/black#50",
+        "number": 71
+    },
+    {
+        "id": "06h3C",
+        "fen": "k2r3r/2q1np2/b1p4p/3pP1p1/Q2P4/R1N5/P4PPP/6K1 w - - 0 31",
+        "side": "w",
+        "rating": 519,
+        "themes": [
+            "mate",
+            "mateIn2",
+            "middlegame",
+            "queensideAttack",
+            "short"
+        ],
+        "category": "mate",
+        "category_label": "Мат",
+        "title": "Мат в 2",
+        "difficulty": "Новичок",
+        "hint": "Ищите форсированный мат: шах, отрезание полей, жертва.",
+        "solution": [
+            "a4a6",
+            "c7a7",
+            "a6a7"
+        ],
+        "line_san": [
+            "Qxa6+",
+            "Qa7",
+            "Qxa7#"
+        ],
+        "first_move": "a4a6",
+        "first_san": "Qxa6+",
+        "source": "https://lichess.org/training/06h3C",
+        "game_url": "https://lichess.org/game/pojQtfSD/black#60",
+        "number": 72
+    },
+    {
+        "id": "05Xzn",
+        "fen": "6k1/1pq2pp1/2p1r2p/p2pr3/P7/1BP2Q1P/1PPR1PP1/3R2K1 b - - 2 25",
+        "side": "b",
+        "rating": 618,
+        "themes": [
+            "kingsideAttack",
+            "mate",
+            "mateIn2",
+            "middlegame",
+            "short"
+        ],
+        "category": "mate",
+        "category_label": "Мат",
+        "title": "Мат в 2",
+        "difficulty": "Новичок",
+        "hint": "Ищите форсированный мат: шах, отрезание полей, жертва.",
+        "solution": [
+            "e5e1",
+            "d1e1",
+            "e6e1"
+        ],
+        "line_san": [
+            "Re1+",
+            "Rxe1",
+            "Rxe1#"
+        ],
+        "first_move": "e5e1",
+        "first_san": "Re1+",
+        "source": "https://lichess.org/training/05Xzn",
+        "game_url": "https://lichess.org/game/1FBbovl9#49",
+        "number": 73
+    },
+    {
+        "id": "0FrOV",
+        "fen": "r5k1/5ppp/1p2p3/p3Q3/2P5/1P5n/P5PP/4R1NK b - - 0 27",
+        "side": "b",
+        "rating": 705,
+        "themes": [
+            "endgame",
+            "master",
+            "mate",
+            "mateIn1",
+            "oneMove",
+            "smotheredMate"
+        ],
+        "category": "mate",
+        "category_label": "Мат",
+        "title": "Мат в 1",
+        "difficulty": "Новичок",
+        "hint": "Ищите форсированный мат: шах, отрезание полей, жертва.",
+        "solution": [
+            "h3f2"
+        ],
+        "line_san": [
+            "Nf2#"
+        ],
+        "first_move": "h3f2",
+        "first_san": "Nf2#",
+        "source": "https://lichess.org/training/0FrOV",
+        "game_url": "https://lichess.org/game/2Hgso7AN#53",
+        "number": 74
+    },
+    {
+        "id": "06WKQ",
+        "fen": "r7/7R/p1p5/1kN5/1Pp3b1/P4n2/1K6/8 w - - 3 43",
+        "side": "w",
+        "rating": 791,
+        "themes": [
+            "endgame",
+            "mate",
+            "mateIn1",
+            "oneMove"
+        ],
+        "category": "mate",
+        "category_label": "Мат",
+        "title": "Мат в 1",
+        "difficulty": "Новичок",
+        "hint": "Ищите форсированный мат: шах, отрезание полей, жертва.",
+        "solution": [
+            "h7b7"
+        ],
+        "line_san": [
+            "Rb7#"
+        ],
+        "first_move": "h7b7",
+        "first_san": "Rb7#",
+        "source": "https://lichess.org/training/06WKQ",
+        "game_url": "https://lichess.org/game/1xKj9WTd/black#84",
+        "number": 75
+    },
+    {
+        "id": "02zOY",
+        "fen": "r4r1k/ppp3pp/1q1pQ3/3P2B1/4R3/8/PP3PPP/R5K1 b - - 0 23",
+        "side": "b",
+        "rating": 855,
+        "themes": [
+            "backRankMate",
+            "long",
+            "mate",
+            "mateIn3",
+            "middlegame",
+            "sacrifice"
+        ],
+        "category": "mate",
+        "category_label": "Мат",
+        "title": "Мат в 3",
+        "difficulty": "Новичок",
+        "hint": "Пожертвуйте материал ради форсированной атаки.",
+        "solution": [
+            "b6f2",
+            "g1h1",
+            "f2f1",
+            "a1f1",
+            "f8f1"
+        ],
+        "line_san": [
+            "Qxf2+",
+            "Kh1",
+            "Qf1+",
+            "Rxf1",
+            "Rxf1#"
+        ],
+        "first_move": "b6f2",
+        "first_san": "Qxf2+",
+        "source": "https://lichess.org/training/02zOY",
+        "game_url": "https://lichess.org/game/UEFHgetY#45",
+        "number": 76
+    },
+    {
+        "id": "0BtKi",
+        "fen": "r1bq2rk/1p2b3/p1pp1pQ1/8/4P2P/1P3N2/1P3PP1/R3R1K1 w - - 1 19",
+        "side": "w",
+        "rating": 922,
+        "themes": [
+            "mate",
+            "mateIn1",
+            "middlegame",
+            "oneMove"
+        ],
+        "category": "mate",
+        "category_label": "Мат",
+        "title": "Мат в 1",
+        "difficulty": "Новичок",
+        "hint": "Ищите форсированный мат: шах, отрезание полей, жертва.",
+        "solution": [
+            "g6h6"
+        ],
+        "line_san": [
+            "Qh6#"
+        ],
+        "first_move": "g6h6",
+        "first_san": "Qh6#",
+        "source": "https://lichess.org/training/0BtKi",
+        "game_url": "https://lichess.org/game/JHXDTAtw/black#36",
+        "number": 77
+    },
+    {
+        "id": "0Edyl",
+        "fen": "1B4k1/5ppp/pqP1p3/3p4/2b5/Q4N1P/1r3PP1/R2R2K1 b - - 0 30",
+        "side": "b",
+        "rating": 968,
+        "themes": [
+            "kingsideAttack",
+            "mate",
+            "mateIn2",
+            "middlegame",
+            "short"
+        ],
+        "category": "mate",
+        "category_label": "Мат",
+        "title": "Мат в 2",
+        "difficulty": "Новичок",
+        "hint": "Ищите форсированный мат: шах, отрезание полей, жертва.",
+        "solution": [
+            "b6f2",
+            "g1h2",
+            "f2g2"
+        ],
+        "line_san": [
+            "Qxf2+",
+            "Kh2",
+            "Qxg2#"
+        ],
+        "first_move": "b6f2",
+        "first_san": "Qxf2+",
+        "source": "https://lichess.org/training/0Edyl",
+        "game_url": "https://lichess.org/game/GkogVRly#59",
+        "number": 78
+    },
+    {
+        "id": "0Fp8T",
+        "fen": "1R6/8/8/k7/8/5Q2/r4PPP/6K1 b - - 0 46",
+        "side": "b",
+        "rating": 1016,
+        "themes": [
+            "backRankMate",
+            "endgame",
+            "long",
+            "mate",
+            "mateIn3",
+            "queenRookEndgame"
+        ],
+        "category": "mate",
+        "category_label": "Мат",
+        "title": "Мат в 3",
+        "difficulty": "Лёгкая",
+        "hint": "Ищите форсированный мат: шах, отрезание полей, жертва.",
+        "solution": [
+            "a2a1",
+            "b8b1",
+            "a1b1",
+            "f3d1",
+            "b1d1"
+        ],
+        "line_san": [
+            "Ra1+",
+            "Rb1",
+            "Rxb1+",
+            "Qd1",
+            "Rxd1#"
+        ],
+        "first_move": "a2a1",
+        "first_san": "Ra1+",
+        "source": "https://lichess.org/training/0Fp8T",
+        "game_url": "https://lichess.org/game/8ARAhp6g#91",
+        "number": 79
+    },
+    {
+        "id": "0H2eb",
+        "fen": "r4rk1/pb1q1ppp/1p2pb2/2p5/3P3Q/2NB4/PPP3PP/R4RK1 w - - 0 14",
+        "side": "w",
+        "rating": 1086,
+        "themes": [
+            "kingsideAttack",
+            "mate",
+            "mateIn1",
+            "middlegame",
+            "oneMove"
+        ],
+        "category": "mate",
+        "category_label": "Мат",
+        "title": "Мат в 1",
+        "difficulty": "Лёгкая",
+        "hint": "Ищите форсированный мат: шах, отрезание полей, жертва.",
+        "solution": [
+            "h4h7"
+        ],
+        "line_san": [
+            "Qxh7#"
+        ],
+        "first_move": "h4h7",
+        "first_san": "Qxh7#",
+        "source": "https://lichess.org/training/0H2eb",
+        "game_url": "https://lichess.org/game/HW8IBnAb/black#26",
+        "number": 80
+    },
+    {
+        "id": "0JtWl",
+        "fen": "8/p3N1p1/1p3r1k/1P2pQnq/2P1P3/1P6/1K3R2/8 w - - 11 56",
+        "side": "w",
+        "rating": 1148,
+        "themes": [
+            "endgame",
+            "mate",
+            "mateIn1",
+            "oneMove"
+        ],
+        "category": "mate",
+        "category_label": "Мат",
+        "title": "Мат в 1",
+        "difficulty": "Лёгкая",
+        "hint": "Ищите форсированный мат: шах, отрезание полей, жертва.",
+        "solution": [
+            "e7g8"
+        ],
+        "line_san": [
+            "Ng8#"
+        ],
+        "first_move": "e7g8",
+        "first_san": "Ng8#",
+        "source": "https://lichess.org/training/0JtWl",
+        "game_url": "https://lichess.org/game/EBCYA32N/black#110",
+        "number": 81
+    },
+    {
+        "id": "0EcCu",
+        "fen": "6R1/8/7k/8/5R2/6PK/8/3q4 b - - 5 82",
+        "side": "b",
+        "rating": 1214,
+        "themes": [
+            "endgame",
+            "mate",
+            "mateIn2",
+            "queenRookEndgame",
+            "short"
+        ],
+        "category": "mate",
+        "category_label": "Мат",
+        "title": "Мат в 2",
+        "difficulty": "Лёгкая",
+        "hint": "Ищите форсированный мат: шах, отрезание полей, жертва.",
+        "solution": [
+            "d1h1",
+            "h3g4",
+            "h1h5"
+        ],
+        "line_san": [
+            "Qh1+",
+            "Kg4",
+            "Qh5#"
+        ],
+        "first_move": "d1h1",
+        "first_san": "Qh1+",
+        "source": "https://lichess.org/training/0EcCu",
+        "game_url": "https://lichess.org/game/6HAi3HVj#163",
+        "number": 82
+    },
+    {
+        "id": "06vTI",
+        "fen": "2k1r2r/p1p2pp1/2P5/3q3p/PQ1p4/6P1/5PbP/R3R1K1 w - - 0 25",
+        "side": "w",
+        "rating": 1283,
+        "themes": [
+            "mate",
+            "mateIn2",
+            "middlegame",
+            "queensideAttack",
+            "short"
+        ],
+        "category": "mate",
+        "category_label": "Мат",
+        "title": "Мат в 2",
+        "difficulty": "Лёгкая",
+        "hint": "Ищите форсированный мат: шах, отрезание полей, жертва.",
+        "solution": [
+            "b4b7",
+            "c8d8",
+            "b7a8"
+        ],
+        "line_san": [
+            "Qb7+",
+            "Kd8",
+            "Qa8#"
+        ],
+        "first_move": "b4b7",
+        "first_san": "Qb7+",
+        "source": "https://lichess.org/training/06vTI",
+        "game_url": "https://lichess.org/game/V8PlEiSd/black#48",
+        "number": 83
+    },
+    {
+        "id": "0Ft2o",
+        "fen": "6rk/2p2p1p/p3pPpQ/1p6/5R2/5RKP/PPPrq1P1/8 w - - 10 33",
+        "side": "w",
+        "rating": 1371,
+        "themes": [
+            "attraction",
+            "endgame",
+            "kingsideAttack",
+            "mate",
+            "mateIn2",
+            "sacrifice",
+            "short"
+        ],
+        "category": "mate",
+        "category_label": "Мат",
+        "title": "Мат в 2",
+        "difficulty": "Средняя",
+        "hint": "Заманите фигуру на неудачное поле.",
+        "solution": [
+            "h6h7",
+            "h8h7",
+            "f4h4"
+        ],
+        "line_san": [
+            "Qxh7+",
+            "Kxh7",
+            "Rh4#"
+        ],
+        "first_move": "h6h7",
+        "first_san": "Qxh7+",
+        "source": "https://lichess.org/training/0Ft2o",
+        "game_url": "https://lichess.org/game/Ukn1tTsd/black#64",
+        "number": 84
+    },
+    {
+        "id": "01riG",
+        "fen": "8/8/4P1kp/2R2Np1/2P5/1P4K1/r7/4n3 b - - 0 35",
+        "side": "b",
+        "rating": 1466,
+        "themes": [
+            "cornerMate",
+            "endgame",
+            "exposedKing",
+            "long",
+            "master",
+            "mate",
+            "mateIn3"
+        ],
+        "category": "mate",
+        "category_label": "Мат",
+        "title": "Мат в 3",
+        "difficulty": "Средняя",
+        "hint": "Ищите форсированный мат: шах, отрезание полей, жертва.",
+        "solution": [
+            "a2g2",
+            "g3h3",
+            "g5g4",
+            "h3h4",
+            "e1f3"
+        ],
+        "line_san": [
+            "Rg2+",
+            "Kh3",
+            "g4+",
+            "Kh4",
+            "Nf3#"
+        ],
+        "first_move": "a2g2",
+        "first_san": "Rg2+",
+        "source": "https://lichess.org/training/01riG",
+        "game_url": "https://lichess.org/game/XCT1rd46#69",
+        "number": 85
+    },
+    {
+        "id": "07Wce",
+        "fen": "r2qr3/1p1b1pk1/p2p2pp/3n1P2/3N4/1PQ5/1P4PP/R3R1K1 w - - 0 28",
+        "side": "w",
+        "rating": 1589,
+        "themes": [
+            "discoveredCheck",
+            "doubleCheck",
+            "mate",
+            "mateIn2",
+            "middlegame",
+            "short"
+        ],
+        "category": "mate",
+        "category_label": "Мат",
+        "title": "Мат в 2",
+        "difficulty": "Средняя",
+        "hint": "Двойной шах нельзя закрыть одним ходом.",
+        "solution": [
+            "d4e6",
+            "g7g8",
+            "c3g7"
+        ],
+        "line_san": [
+            "Ne6+",
+            "Kg8",
+            "Qg7#"
+        ],
+        "first_move": "d4e6",
+        "first_san": "Ne6+",
+        "source": "https://lichess.org/training/07Wce",
+        "game_url": "https://lichess.org/game/up48WuwB/black#54",
+        "number": 86
+    },
+    {
+        "id": "02I6H",
+        "fen": "2kr2nr/pp1b1ppp/2nB4/1B1N4/Q2P4/7P/Pq1NKP2/8 w - - 2 16",
+        "side": "w",
+        "rating": 1766,
+        "themes": [
+            "long",
+            "mate",
+            "mateIn3",
+            "middlegame",
+            "queensideAttack",
+            "sacrifice"
+        ],
+        "category": "mate",
+        "category_label": "Мат",
+        "title": "Мат в 3",
+        "difficulty": "Сложная",
+        "hint": "Пожертвуйте материал ради форсированной атаки.",
+        "solution": [
+            "d5b6",
+            "a7b6",
+            "a4a8",
+            "c6b8",
+            "a8b8"
+        ],
+        "line_san": [
+            "Nb6+",
+            "axb6",
+            "Qa8+",
+            "Nb8",
+            "Qxb8#"
+        ],
+        "first_move": "d5b6",
+        "first_san": "Nb6+",
+        "source": "https://lichess.org/training/02I6H",
+        "game_url": "https://lichess.org/game/e71xtyYm/black#30",
+        "number": 87
+    },
+    {
+        "id": "0HbNN",
+        "fen": "6k1/p4pp1/2Q5/3n1PPP/8/2P5/Pq1r4/4R1K1 w - - 0 37",
+        "side": "w",
+        "rating": 2199,
+        "themes": [
+            "endgame",
+            "long",
+            "mate",
+            "mateIn3",
+            "sacrifice"
+        ],
+        "category": "mate",
+        "category_label": "Мат",
+        "title": "Мат в 3",
+        "difficulty": "Высокая",
+        "hint": "Пожертвуйте материал ради форсированной атаки.",
+        "solution": [
+            "e1e8",
+            "g8h7",
+            "c6g6",
+            "f7g6",
+            "f5g6"
+        ],
+        "line_san": [
+            "Re8+",
+            "Kh7",
+            "Qg6+",
+            "fxg6",
+            "fxg6#"
+        ],
+        "first_move": "e1e8",
+        "first_san": "Re8+",
+        "source": "https://lichess.org/training/0HbNN",
+        "game_url": "https://lichess.org/game/TOvh41fK/black#72",
+        "number": 88
+    },
+    {
+        "id": "06RPl",
+        "fen": "8/8/6K1/7P/1p6/8/1k6/8 w - - 1 59",
+        "side": "w",
+        "rating": 424,
+        "themes": [
+            "advancedPawn",
+            "crushing",
+            "endgame",
+            "long",
+            "master",
+            "pawnEndgame",
+            "promotion"
+        ],
+        "category": "endgame",
+        "category_label": "Эндшпиль",
+        "title": "Превращение пешки",
+        "difficulty": "Новичок",
+        "hint": "Пешка может стать ферзём или другой фигурой.",
+        "solution": [
+            "h5h6",
+            "b2c2",
+            "h6h7",
+            "b4b3",
+            "h7h8q"
+        ],
+        "line_san": [
+            "h6",
+            "Kc2",
+            "h7",
+            "b3",
+            "h8=Q"
+        ],
+        "first_move": "h5h6",
+        "first_san": "h6",
+        "source": "https://lichess.org/training/06RPl",
+        "game_url": "https://lichess.org/game/vKCARRxP/black#116",
+        "number": 89
+    },
+    {
+        "id": "06gh6",
+        "fen": "7R/8/p7/8/1PK2p1k/r6P/8/8 b - - 3 56",
+        "side": "b",
+        "rating": 948,
+        "themes": [
+            "crushing",
+            "endgame",
+            "master",
+            "rookEndgame",
+            "short"
+        ],
+        "category": "endgame",
+        "category_label": "Эндшпиль",
+        "title": "Решающий удар",
+        "difficulty": "Новичок",
+        "hint": "Оцените активность короля и проходные пешки.",
+        "solution": [
+            "h4g3",
+            "h3h4",
+            "f4f3"
+        ],
+        "line_san": [
+            "Kg3",
+            "h4",
+            "f3"
+        ],
+        "first_move": "h4g3",
+        "first_san": "Kg3",
+        "source": "https://lichess.org/training/06gh6",
+        "game_url": "https://lichess.org/game/sB21m3IJ#111",
+        "number": 90
+    },
+    {
+        "id": "0BVPw",
+        "fen": "8/1p6/p1p1k1p1/P1P1Pp1p/KP1PpP1P/6P1/8/8 b - - 0 44",
+        "side": "b",
+        "rating": 1132,
+        "themes": [
+            "advancedPawn",
+            "crushing",
+            "endgame",
+            "pawnEndgame",
+            "short"
+        ],
+        "category": "endgame",
+        "category_label": "Эндшпиль",
+        "title": "Проходная пешка",
+        "difficulty": "Лёгкая",
+        "hint": "Оцените активность короля и проходные пешки.",
+        "solution": [
+            "e4e3",
+            "a4b3",
+            "e3e2"
+        ],
+        "line_san": [
+            "e3",
+            "Kb3",
+            "e2"
+        ],
+        "first_move": "e4e3",
+        "first_san": "e3",
+        "source": "https://lichess.org/training/0BVPw",
+        "game_url": "https://lichess.org/game/YQeRSBjF#87",
+        "number": 91
+    },
+    {
+        "id": "0K9Q0",
+        "fen": "8/5ppk/1P5p/1qQ5/3p4/3b1P1P/6PK/8 w - - 2 40",
+        "side": "w",
+        "rating": 1266,
+        "themes": [
+            "advancedPawn",
+            "crushing",
+            "endgame",
+            "short"
+        ],
+        "category": "endgame",
+        "category_label": "Эндшпиль",
+        "title": "Проходная пешка",
+        "difficulty": "Лёгкая",
+        "hint": "Оцените активность короля и проходные пешки.",
+        "solution": [
+            "c5b5",
+            "d3b5",
+            "b6b7"
+        ],
+        "line_san": [
+            "Qxb5",
+            "Bxb5",
+            "b7"
+        ],
+        "first_move": "c5b5",
+        "first_san": "Qxb5",
+        "source": "https://lichess.org/training/0K9Q0",
+        "game_url": "https://lichess.org/game/BDVbMdBV/black#78",
+        "number": 92
+    },
+    {
+        "id": "02PP0",
+        "fen": "r3r1k1/5pp1/7p/pPq5/P2Q4/5P2/6P1/R2R2K1 b - - 2 33",
+        "side": "b",
+        "rating": 1377,
+        "themes": [
+            "crushing",
+            "endgame",
+            "long"
+        ],
+        "category": "endgame",
+        "category_label": "Эндшпиль",
+        "title": "Решающий удар",
+        "difficulty": "Средняя",
+        "hint": "Оцените активность короля и проходные пешки.",
+        "solution": [
+            "e8e1",
+            "g1f2",
+            "c5d4",
+            "d1d4",
+            "e1a1"
+        ],
+        "line_san": [
+            "Re1+",
+            "Kf2",
+            "Qxd4+",
+            "Rxd4",
+            "Rxa1"
+        ],
+        "first_move": "e8e1",
+        "first_san": "Re1+",
+        "source": "https://lichess.org/training/02PP0",
+        "game_url": "https://lichess.org/game/5sMukbo6#65",
+        "number": 93
+    },
+    {
+        "id": "0O05D",
+        "fen": "8/1p1P2k1/pq4p1/5rb1/4R3/2PB3P/PP4Q1/1K6 b - - 10 42",
+        "side": "b",
+        "rating": 1484,
+        "themes": [
+            "advantage",
+            "endgame",
+            "short"
+        ],
+        "category": "endgame",
+        "category_label": "Эндшпиль",
+        "title": "Точный эндшпиль",
+        "difficulty": "Средняя",
+        "hint": "Оцените активность короля и проходные пешки.",
+        "solution": [
+            "f5f2",
+            "g2f2",
+            "b6f2"
+        ],
+        "line_san": [
+            "Rf2",
+            "Qxf2",
+            "Qxf2"
+        ],
+        "first_move": "f5f2",
+        "first_san": "Rf2",
+        "source": "https://lichess.org/training/0O05D",
+        "game_url": "https://lichess.org/game/TVBLFnJQ#83",
+        "number": 94
+    },
+    {
+        "id": "0CJO1",
+        "fen": "8/6Np/5p2/4p1P1/7P/3n1k2/5P2/6K1 b - - 0 50",
+        "side": "b",
+        "rating": 1598,
+        "themes": [
+            "crushing",
+            "endgame",
+            "knightEndgame",
+            "master",
+            "masterVsMaster",
+            "short"
+        ],
+        "category": "endgame",
+        "category_label": "Эндшпиль",
+        "title": "Решающий удар",
+        "difficulty": "Средняя",
+        "hint": "Оцените активность короля и проходные пешки.",
+        "solution": [
+            "f6g5",
+            "h4g5",
+            "d3f2"
+        ],
+        "line_san": [
+            "fxg5",
+            "hxg5",
+            "Nxf2"
+        ],
+        "first_move": "f6g5",
+        "first_san": "fxg5",
+        "source": "https://lichess.org/training/0CJO1",
+        "game_url": "https://lichess.org/game/Q74Kfql4#99",
+        "number": 95
+    },
+    {
+        "id": "05PzM",
+        "fen": "6k1/8/2Pq2p1/3P1p2/7p/r6P/6Q1/6RK b - - 7 39",
+        "side": "b",
+        "rating": 1700,
+        "themes": [
+            "crushing",
+            "endgame",
+            "short"
+        ],
+        "category": "endgame",
+        "category_label": "Эндшпиль",
+        "title": "Решающий удар",
+        "difficulty": "Сложная",
+        "hint": "Оцените активность короля и проходные пешки.",
+        "solution": [
+            "a3g3",
+            "g2f1",
+            "d6d5"
+        ],
+        "line_san": [
+            "Rg3",
+            "Qf1",
+            "Qxd5+"
+        ],
+        "first_move": "a3g3",
+        "first_san": "Rg3",
+        "source": "https://lichess.org/training/05PzM",
+        "game_url": "https://lichess.org/game/2ZNzS2hi#77",
+        "number": 96
+    },
+    {
+        "id": "0EW20",
+        "fen": "4rk2/1p2rp2/p1p1p1p1/P5NR/8/3B1q2/1PP2PPP/6K1 w - - 0 32",
+        "side": "w",
+        "rating": 1812,
+        "themes": [
+            "advantage",
+            "endgame",
+            "long"
+        ],
+        "category": "endgame",
+        "category_label": "Эндшпиль",
+        "title": "Точный эндшпиль",
+        "difficulty": "Сложная",
+        "hint": "Оцените активность короля и проходные пешки.",
+        "solution": [
+            "h5h8",
+            "f8g7",
+            "h8h7",
+            "g7g8",
+            "g2f3"
+        ],
+        "line_san": [
+            "Rh8+",
+            "Kg7",
+            "Rh7+",
+            "Kg8",
+            "gxf3"
+        ],
+        "first_move": "h5h8",
+        "first_san": "Rh8+",
+        "source": "https://lichess.org/training/0EW20",
+        "game_url": "https://lichess.org/game/KCCYnkQq/black#62",
+        "number": 97
+    },
+    {
+        "id": "02p9D",
+        "fen": "8/p1k2p2/1pp1p3/1P2P2p/P1P1K3/4b2P/8/8 w - - 0 40",
+        "side": "w",
+        "rating": 1947,
+        "themes": [
+            "crushing",
+            "enPassant",
+            "endgame",
+            "long"
+        ],
+        "category": "endgame",
+        "category_label": "Эндшпиль",
+        "title": "Решающий удар",
+        "difficulty": "Высокая",
+        "hint": "Оцените активность короля и проходные пешки.",
+        "solution": [
+            "e4e3",
+            "c6b5",
+            "c4b5",
+            "f7f5",
+            "e5f6"
+        ],
+        "line_san": [
+            "Kxe3",
+            "cxb5",
+            "cxb5",
+            "f5",
+            "exf6"
+        ],
+        "first_move": "e4e3",
+        "first_san": "Kxe3",
+        "source": "https://lichess.org/training/02p9D",
+        "game_url": "https://lichess.org/game/hKigyD3R/black#78",
+        "number": 98
+    },
+    {
+        "id": "0HaWk",
+        "fen": "8/8/1KPk4/1P6/Pr6/8/8/8 w - - 1 65",
+        "side": "w",
+        "rating": 2069,
+        "themes": [
+            "crushing",
+            "endgame",
+            "master",
+            "quietMove",
+            "rookEndgame",
+            "short"
+        ],
+        "category": "endgame",
+        "category_label": "Эндшпиль",
+        "title": "Тихий ход",
+        "difficulty": "Высокая",
+        "hint": "Оцените активность короля и проходные пешки.",
+        "solution": [
+            "a4a5",
+            "b4g4",
+            "a5a6"
+        ],
+        "line_san": [
+            "a5",
+            "Rg4",
+            "a6"
+        ],
+        "first_move": "a4a5",
+        "first_san": "a5",
+        "source": "https://lichess.org/training/0HaWk",
+        "game_url": "https://lichess.org/game/73QkjKUi/black#128",
+        "number": 99
+    },
+    {
+        "id": "0LFNV",
+        "fen": "2n3k1/2P2pb1/3Bp1p1/p1K1P1Pp/b4P1P/5B2/p7/N7 w - - 1 43",
+        "side": "w",
+        "rating": 2200,
+        "themes": [
+            "crushing",
+            "endgame",
+            "short"
+        ],
+        "category": "endgame",
+        "category_label": "Эндшпиль",
+        "title": "Решающий удар",
+        "difficulty": "Высокая",
+        "hint": "Оцените активность короля и проходные пешки.",
+        "solution": [
+            "f3c6",
+            "a4c6",
+            "c5c6"
+        ],
+        "line_san": [
+            "Bc6",
+            "Bxc6",
+            "Kxc6"
+        ],
+        "first_move": "f3c6",
+        "first_san": "Bc6",
+        "source": "https://lichess.org/training/0LFNV",
+        "game_url": "https://lichess.org/game/n5omvU72/black#84",
+        "number": 100
+    }
+]

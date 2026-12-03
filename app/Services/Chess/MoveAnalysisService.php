@@ -73,7 +73,10 @@ final class MoveAnalysisService
             GameMoveAnalysis::query()->where('game_id', $game->id)->delete();
 
             if ($rows !== []) {
-                GameMoveAnalysis::query()->insert($rows);
+                // SQLite caps a statement at 999 bound variables; 50 rows × 14 columns stays well below it.
+                foreach (array_chunk($rows, 50) as $chunk) {
+                    GameMoveAnalysis::query()->insert($chunk);
+                }
             }
         });
 

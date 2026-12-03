@@ -290,6 +290,20 @@ php artisan optimize
 `APP_URL` обязательно должен совпадать с публичным адресом сайта — от него
 строятся ссылки и QR-коды.
 
+## Дизайн
+
+Направление — клубный бюллетень: тёплая бумага, чернила и один алый акцент.
+Доска остаётся главным цветным элементом, интерфейс — плоским и линейным.
+
+- `public/assets/css/redesign.css` — слой поверх `app.css`, `compact.css` и `surface.css`; загружается последним.
+- Токены: `--bg`, `--surface`, `--cream`, `--brass`, `--line`; светлая и тёмная темы.
+- Шрифты: Unbounded (заголовки), Golos Text (текст), JetBrains Mono (цифры и метки). Все лежат локально в `public/assets/fonts`.
+- Радиусы 2–4 px, без градиентов и теней; hover и focus-состояния обязательны.
+- Макет проверяется на 390, 768, 1024 и 1440 px; на мобильных кнопки не меньше 44 px.
+
+Навык `ui-ux-pro-max` установлен в `.opencode/skills/ui-ux-pro-max` (MIT) и
+используется для поиска стилей, палитр, типографики и UX-правил.
+
 ## Тесты
 
 ```bash
@@ -318,6 +332,7 @@ app/
   Services/Tournaments/      швейцарка, таблица, турнирный сервис
 resources/lessons/           уроки: FEN, ходы, объяснения
 resources/views/             Blade: клуб, игра, турниры, админ
+public/assets/css/           app.css, compact.css, surface.css, redesign.css
 public/assets/               CSS, JS, локальные шрифты, favicon
 database/migrations/         схема MySQL/SQLite
 tests/                       Unit + Feature

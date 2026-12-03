@@ -8,12 +8,13 @@ use App\Enums\GameStatus;
 use App\Enums\TournamentStatus;
 use App\Models\Game;
 use App\Models\Tournament;
+use App\Services\Lessons\LessonRepository;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
 
 final class HomeController extends Controller
 {
-    public function __invoke(Request $request): View
+    public function __invoke(Request $request, LessonRepository $lessons): View
     {
         $user = $request->user();
 
@@ -38,6 +39,7 @@ final class HomeController extends Controller
         return view('home', [
             'botLevels' => config('chess.bots'),
             'presets' => config('chess.time_presets'),
+            'lessonsCount' => $lessons->totalLessons(),
             'openTournaments' => $openTournaments,
             'myGames' => $myGames,
             'myTournaments' => $user === null

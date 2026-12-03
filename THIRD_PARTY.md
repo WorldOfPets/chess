@@ -13,9 +13,13 @@
 | BaconQrCode | BSD-2-Clause | https://github.com/Bacon/BaconQrCode |
 | Golos Text | SIL Open Font License 1.1 | https://fonts.google.com/specimen/Golos+Text |
 | Cormorant Garamond | SIL Open Font License 1.1 | https://fonts.google.com/specimen/Cormorant+Garamond |
+| Unbounded | SIL Open Font License 1.1 | https://fonts.google.com/specimen/Unbounded |
+| JetBrains Mono | SIL Open Font License 1.1 | https://www.jetbrains.com/lp/mono/ |
 | ECC (навыки и агенты) | MIT | https://github.com/affaan-m/ECC |
+| UI/UX Pro Max (навык и данные) | MIT | https://github.com/nextlevelbuilder/ui-ux-pro-max-skill |
 
 Тексты лицензий ECC и сведения о заимствованных навыках/агентах находятся в
-`.opencode/ATTRIBUTION.md`.
+`.opencode/ATTRIBUTION.md`. Лицензия UI/UX Pro Max лежит в
+`.opencode/skills/ui-ux-pro-max/LICENSE`.
 
 Шахматные глифы — символы Unicode, отображаются системным шрифтом.

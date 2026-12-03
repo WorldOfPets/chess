@@ -10,8 +10,8 @@
     "display": "standalone",
     "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
     "orientation": "any",
-    "background_color": "#0d1410",
-    "theme_color": "#0d1410",
+    "background_color": "#12100c",
+    "theme_color": "#12100c",
     "categories": ["games", "education", "sports"],
     "icons": [
         {

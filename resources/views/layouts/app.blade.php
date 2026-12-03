@@ -10,7 +10,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <meta name="theme-color" content="#141311">
+    <meta name="theme-color" content="#12100c">
     <meta name="color-scheme" content="light dark">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -27,7 +27,7 @@
                 document.documentElement.style.colorScheme = theme;
                 var meta = document.querySelector('meta[name="theme-color"]');
                 if (meta) {
-                    meta.setAttribute('content', theme === 'light' ? '#f7f4ee' : '#141311');
+                    meta.setAttribute('content', theme === 'light' ? '#f3eee3' : '#12100c');
                 }
             } catch (error) {
                 document.documentElement.dataset.theme = 'dark';
@@ -49,6 +49,7 @@
     <link rel="stylesheet" href="{{ asset('assets/css/app.css') }}?v={{ filemtime(public_path('assets/css/app.css')) }}">
     <link rel="stylesheet" href="{{ asset('assets/css/compact.css') }}?v={{ filemtime(public_path('assets/css/compact.css')) }}">
     <link rel="stylesheet" href="{{ asset('assets/css/surface.css') }}?v={{ filemtime(public_path('assets/css/surface.css')) }}">
+    <link rel="stylesheet" href="{{ asset('assets/css/redesign.css') }}?v={{ filemtime(public_path('assets/css/redesign.css')) }}">
     @stack('head')
 </head>
 <body class="{{ $bodyClass }}">

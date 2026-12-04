@@ -1,5 +1,5 @@
 /* Gambit PWA service worker: static assets are cached, HTML stays live. */
-const VERSION = 'gambit-v1-20261202';
+const VERSION = 'gambit-v1-20261204';
 const STATIC_CACHE = `${VERSION}-static`;
 const OFFLINE_URL = '/offline';
 

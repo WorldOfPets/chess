@@ -708,8 +708,9 @@ final class TournamentService
         }
 
         DB::transaction(function () use ($game, $chess, $rows, $result, $reason, $now): void {
-            if ($rows !== []) {
-                DB::table('game_moves')->insert($rows);
+            // SQLite caps a statement at 999 bound variables; 50 rows × 11 columns stays below it.
+            foreach (array_chunk($rows, 50) as $chunk) {
+                DB::table('game_moves')->insert($chunk);
             }
 
             $game->update([
@@ -724,7 +725,7 @@ final class TournamentService
                 'finished_at' => $now,
                 'version' => (int) $game->version + 1,
             ]);
-        });
+        }, 3);
 
         $game->refresh();
         event(new GameFinished($game));

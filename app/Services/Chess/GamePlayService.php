@@ -446,7 +446,7 @@ final class GamePlayService
             }
 
             return $locked->refresh();
-        });
+        }, 3);
     }
 
     public function makeBotMove(Game $game): Game
@@ -501,7 +501,7 @@ final class GamePlayService
             $this->finish($locked, $result, Game::REASON_RESIGN);
 
             return $locked->refresh();
-        });
+        }, 3);
     }
 
     public function offerDraw(Game $game, string $side): Game

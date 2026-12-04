@@ -1775,11 +1775,10 @@
         pollTimer = window.setTimeout(poll, delay);
     }
 
-    function statePollUrl(longPoll = false) {
+    function statePollUrl() {
         const url = new URL(stateUrl, window.location.origin);
 
         if (lastRevision) url.searchParams.set('since', lastRevision);
-        if (longPoll) url.searchParams.set('wait', '8');
 
         return url.toString();
     }
@@ -1799,25 +1798,16 @@
 
         pollInFlight = true;
 
-        const longPoll = Boolean(
-            state?.status === 'active'
-            && state?.your_side
-            && !state?.can_move
-            && lastRevision
-            && !finished
-            && !document.hidden
-        );
-        const startedAt = performance.now();
         let requestTimeout = null;
 
         try {
             const controller = new AbortController();
             requestTimeout = window.setTimeout(
                 () => controller.abort(),
-                longPoll ? 12000 : 8000,
+                8000,
             );
 
-            const data = await fetchJson(statePollUrl(longPoll), {
+            const data = await fetchJson(statePollUrl(), {
                 signal: controller.signal,
             });
             connectionNotified = false;
@@ -1843,7 +1833,6 @@
             window.clearTimeout(requestTimeout);
             pollInFlight = false;
 
-            const elapsed = performance.now() - startedAt;
             const waitingForOpponent = Boolean(
                 state?.status === 'active'
                 && state?.your_side
@@ -1852,16 +1841,16 @@
                 && !finished
             );
 
-            let delay = 1800;
+            let delay = 2500;
 
             if (finished || isTerminalStatus()) {
                 delay = 10000;
             } else if (document.hidden) {
-                delay = 4000;
+                delay = 5000;
             } else if (state?.can_move) {
-                delay = 1200;
+                delay = 1500;
             } else if (waitingForOpponent) {
-                delay = longPoll && elapsed > 1000 ? 120 : 800;
+                delay = 2500;
             }
 
             schedulePoll(delay);

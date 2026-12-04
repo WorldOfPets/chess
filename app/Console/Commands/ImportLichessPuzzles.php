@@ -7,6 +7,7 @@ namespace App\Console\Commands;
 use App\Models\Puzzle;
 use App\Services\Puzzles\PuzzleFactory;
 use Illuminate\Console\Command;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\DB;
 
 final class ImportLichessPuzzles extends Command
@@ -141,6 +142,9 @@ final class ImportLichessPuzzles extends Command
 
         $this->info("Готово. Импортировано {$imported}, пропущено {$skipped}, прочитано {$read}.");
         $this->line('Всего в таблице: '.Puzzle::query()->count());
+
+        Cache::forget('puzzles:total:v1');
+        Cache::forget('puzzles:category-counts:v1');
 
         return self::SUCCESS;
     }

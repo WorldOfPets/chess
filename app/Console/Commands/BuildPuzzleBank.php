@@ -6,6 +6,7 @@ namespace App\Console\Commands;
 
 use App\Services\Puzzles\PuzzleFactory;
 use Illuminate\Console\Command;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Http;
 
@@ -92,6 +93,9 @@ final class BuildPuzzleBank extends Command
         foreach ($counts as $category => $count) {
             $this->line("  {$category}: {$count}");
         }
+
+        Cache::forget('puzzles:total:v1');
+        Cache::forget('puzzles:category-counts:v1');
 
         return self::SUCCESS;
     }

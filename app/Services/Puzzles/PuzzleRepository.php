@@ -6,6 +6,7 @@ namespace App\Services\Puzzles;
 
 use App\Models\Puzzle;
 use Illuminate\Pagination\LengthAwarePaginator;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Schema;
 
 final class PuzzleRepository
@@ -92,17 +93,31 @@ final class PuzzleRepository
     }
 
     /**
+     * @return array<string, int>
+     */
+    private function categoryCounts(): array
+    {
+        return Puzzle::query()
+            ->select('category')
+            ->selectRaw('count(*) as total')
+            ->groupBy('category')
+            ->pluck('total', 'category')
+            ->all();
+    }
+
+    /**
      * @return array<string, array{label: string, count: int}>
      */
     public function categories(): array
     {
         if ($this->usesDatabase()) {
-            $counts = Puzzle::query()
-                ->select('category')
-                ->selectRaw('count(*) as total')
-                ->groupBy('category')
-                ->pluck('total', 'category')
-                ->all();
+            $counts = app()->isProduction()
+                ? Cache::remember(
+                    'puzzles:category-counts:v1',
+                    now()->addHour(),
+                    fn (): array => $this->categoryCounts(),
+                )
+                : $this->categoryCounts();
         } else {
             $counts = [];
 
@@ -158,7 +173,21 @@ final class PuzzleRepository
                 $query->where('category', $category);
             }
 
-            $paginator = $query->paginate($perPage, ['*'], 'page', $page);
+            $total = $category !== null && $category !== ''
+                ? (int) ($this->categories()[$category]['count'] ?? 0)
+                : $this->total();
+
+            $paginator = new LengthAwarePaginator(
+                $query->forPage($page, $perPage)->get(),
+                $total,
+                $perPage,
+                $page,
+                [
+                    'path' => route('puzzles.index'),
+                    'query' => $category === null || $category === '' ? [] : ['theme' => $category],
+                ],
+            );
+
             $paginator->setCollection($paginator->getCollection()->map(fn (Puzzle $puzzle): array => [
                 'id' => $puzzle->puzzle_id,
                 'number' => $puzzle->id,
@@ -190,7 +219,19 @@ final class PuzzleRepository
 
     public function total(): int
     {
-        return $this->usesDatabase() ? Puzzle::query()->count() : count($this->all());
+        if (! $this->usesDatabase()) {
+            return count($this->all());
+        }
+
+        if (! app()->isProduction()) {
+            return Puzzle::query()->count();
+        }
+
+        return Cache::remember(
+            'puzzles:total:v1',
+            now()->addHour(),
+            static fn (): int => Puzzle::query()->count(),
+        );
     }
 
     /**
